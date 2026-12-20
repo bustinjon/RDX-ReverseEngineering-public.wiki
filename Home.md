@@ -47,7 +47,7 @@ To remove Hackura and return to factory projection, follow the [Linux uninstall 
 
 \* Full-screen Android Auto is already available from Acura.
 
-The T400 and T400b notes describe tests on the **2019 and 2021 Acura RDX**. The touchpad and USB port photos show a **2023 Acura TLX** and may look different on an RDX. If your menus differ, stop and record what you see. A successful ADB connection alone does not confirm compatibility.
+The touchpad and USB port photos show a **2023 Acura TLX** and may look different on an RDX. If your menus differ, stop and record what you see. A successful ADB connection alone does not confirm compatibility.
 
 ## Before you go to the car
 
