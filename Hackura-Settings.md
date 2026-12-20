@@ -134,4 +134,8 @@ Open **Hackura settings → Developer**. This is Hackura’s own menu. Leave the
 
 **To apply a channel or stutter change**, press **Back**, switch **Wireless Android Auto** off, then on again. This interrupts the current wireless session. Reconnect and check whether the symptom changed.
 
-[Back to post-install setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup) · [Return to the main screen](#main-screen)
+[Return to the main screen](#main-screen)
+
+---
+
+[← Previous · Post-install setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup) &nbsp; · &nbsp; [Next · Wireless troubleshooting →](https://github.com/jefflikesbagels/hackura-docs/wiki/Bluetooth-Troubleshooting)

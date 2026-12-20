@@ -122,4 +122,6 @@ Open the [settings guide](https://github.com/jefflikesbagels/hackura-docs/wiki/H
 | Hackura opens only when selected manually | Confirm the [main phone and connection mode](#choose-your-main-phone). |
 | USB works but wireless doesn’t | [Check Bluetooth and re-pair your phone](https://github.com/jefflikesbagels/hackura-docs/wiki/Bluetooth-Troubleshooting). |
 
-[Back to getting started](https://github.com/jefflikesbagels/hackura-docs/wiki/Home) · [Head unit controls](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit)
+---
+
+[← Previous · Install or update](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#install-or-update-an-existing-package) &nbsp; · &nbsp; [Next · Hackura settings →](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings)

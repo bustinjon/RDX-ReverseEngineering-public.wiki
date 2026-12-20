@@ -69,4 +69,8 @@ Some phones call this **Unpair**. For other menu layouts, see [Google’s Blueto
 
 If the issue persists, note the phone model, Android version, Hackura version, whether USB works and the last status you saw. Use **Developer → Save logs** soon after the problem occurs. Review logs for personal details before sharing them.
 
-[Back to wireless setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#go-wireless) · [Hackura settings](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings)
+[Back to wireless setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#go-wireless)
+
+---
+
+[← Previous · Hackura settings](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings) &nbsp; · &nbsp; [Next · Optional photo checklist →](https://github.com/jefflikesbagels/hackura-docs/wiki/Photo-Checklist)

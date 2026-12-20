@@ -102,6 +102,8 @@ If you stop here, [restore the USB mode](#4-restore-phone-projection) before lea
 
 **Using the T400 Linux kit?** Leave the laptop connected and [return to Check car](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#check-car). For a manual check, continue below.
 
+[Next · Check car on Linux →](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#check-car)
+
 ## 3. Read the head unit details
 
 These commands read three values. Run them one at a time and record each result.
@@ -131,4 +133,8 @@ Record any differences as shown. If the screen command prints two sizes, use the
 
 **CARPLAY controls both Android Auto and Apple CarPlay** on the documented RDX units. If Android Auto worked before and now the phone only charges, check that you restored **CARPLAY**. There is no separate Android Auto option in this menu.
 
-[← Laptop setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup) · [Back to getting started](https://github.com/jefflikesbagels/hackura-docs/wiki/Home)
+If you already restored phone projection, [reconnect in ADB mode](#1-select-adb-mode) before running **Check car**. If Hackura is already installed, go to [post-install setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup).
+
+---
+
+[← Previous · Linux](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#check-your-setup) &nbsp; · &nbsp; [← Previous · Windows](https://github.com/jefflikesbagels/hackura-docs/wiki/Windows-Setup) &nbsp; · &nbsp; [Next · Check car on Linux →](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#check-car)

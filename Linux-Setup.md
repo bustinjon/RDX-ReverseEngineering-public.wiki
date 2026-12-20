@@ -120,6 +120,8 @@ The first command should print **Android Debug Bridge version**. The second shou
 
 Take the laptop to the parked car and unplug your phone. Follow [Select ADB mode](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#1-select-adb-mode) and [Authorize the laptop](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#2-authorize-the-laptop). When `adb devices` shows one entry marked `device`, leave the cable connected and return here.
 
+[← Previous · Laptop setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup) &nbsp; · &nbsp; [Next · Connect to the head unit →](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit)
+
 ## Check car
 
 From the kit folder, run `./hackura.sh` again. Choose **1 · Check car**.
@@ -151,6 +153,8 @@ Use **4 · Install / Update** only after a match and with your own trusted packa
 
 Press **Enter** and choose **0**. Continue to [Post-install setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup) to restore the USB port, add Hackura to Home and set up your phone.
 
+[← Previous · Check compatibility](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#check-compatibility) &nbsp; · &nbsp; [Next · Post-install setup →](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup)
+
 ## Uninstall
 
 This is a separate procedure for removing Hackura. Skip it if you want to keep using the app.
@@ -164,4 +168,14 @@ This is a separate procedure for removing Hackura. Skip it if you want to keep u
 
 [Restore the USB port](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#4-restore-phone-projection), re-enable your phone in **Settings → Connections → Android Auto** and restart the car. Check that factory projection works again.
 
-[← Laptop setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup) · [Head unit guide](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit) · [Back to the menu](#run-the-linux-utility)
+[Back to the menu](#run-the-linux-utility)
+
+---
+
+**Laptop setup**
+
+[← Previous · Laptop setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup) &nbsp; · &nbsp; [Next · Connect to the head unit →](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit)
+
+**Installation**
+
+[← Previous · Head unit](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#2-authorize-the-laptop) &nbsp; · &nbsp; [Next · Post-install setup →](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup)

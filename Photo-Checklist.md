@@ -13,3 +13,7 @@ The guide already includes the touchpad, USB port and diagnostic screens. Use th
 | 09 | [Head unit](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#3-read-the-head-unit-details) | Device code, Android release and physical screen size. |
 
 Take photos while parked. Before sharing, crop or cover account names, serial numbers, fingerprints, notifications, paired phones and map destinations. Include the model year and trim if the controls differ from those shown in the guide.
+
+---
+
+[← Previous · Wireless troubleshooting](https://github.com/jefflikesbagels/hackura-docs/wiki/Bluetooth-Troubleshooting) &nbsp; · &nbsp; [Next · Getting started →](https://github.com/jefflikesbagels/hackura-docs/wiki/Home)

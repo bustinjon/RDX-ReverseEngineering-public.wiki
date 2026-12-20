@@ -58,8 +58,10 @@ The T400 and T400b notes describe tests on the **2019 and 2021 Acura RDX**. The 
 
 <!-- Photo 01 | Dashboard overview with display and controls in the same frame. -->
 
-[Next → Set up your laptop](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup)
-
 ## Contribute
 
 Use the [photo and screenshot checklist](https://github.com/jefflikesbagels/hackura-docs/wiki/Photo-Checklist) to see which images the guide still needs.
+
+---
+
+[Next · Set up your laptop →](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup)
