@@ -21,6 +21,8 @@ The T400 and T400b notes describe tests on the **2019 and 2021 Acura RDX**. The 
 
 ## Follow the guide
 
+**Already installed Hackura?** [Add it to Home, disable factory Android Auto and set up your phone](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup).
+
 | Step | What you’ll do | When you’re ready to move on |
 | --- | --- | --- |
 | 1 · [Getting started](#before-you-go-to-the-car) | Gather your equipment and identify the controls. | You can locate the three buttons and the phone projection port. |

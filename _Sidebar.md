@@ -4,6 +4,13 @@
 2. [Laptop setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup)
 3. [Head unit](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit)
 
+**[Post-install setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup)**
+
+- [Add Hackura to Home](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#add-hackura-to-home)
+- [Disable factory Android Auto](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#disable-factory-android-auto)
+- [Choose your main phone](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#choose-your-main-phone)
+- [Go wireless](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#go-wireless)
+
 **Quick links**
 
 - [Vehicle compatibility](https://github.com/jefflikesbagels/hackura-docs/wiki/Home#vehicle-compatibility)

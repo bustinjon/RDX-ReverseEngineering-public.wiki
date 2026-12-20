@@ -143,13 +143,13 @@ Press **Enter**, then choose **2 · Compatibility**. The utility compares the de
 
 Use **4 · Install / Update** only after a match and with your own trusted package already in `installer/app/`. You need `hackura.apk`, `build.json` and the corresponding `known-builds.json`. If those files are missing, stop here. This guide covers an existing package.
 
-1. Keep the vehicle parked, phone unplugged and laptop connected in ADB mode. On the car, go to **Settings → Connections → Android Auto**, choose your phone and select **Disable** to prevent the factory receiver competing with Hackura.
+1. Keep the vehicle parked, phone unplugged and laptop connected in ADB mode. On the car, go to **Settings → Connections → Android Auto**, choose your phone and [select **Disable**](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#disable-factory-android-auto) to prevent the factory receiver competing with Hackura.
 2. Choose **4** and check the build label. The utility grants access to secure settings and enables an accessibility service for automatic startup. Enter **Y** only if you accept those changes.
 3. Wait for **Hackura T400 is installed** or the equivalent message for your build. **App installed and verified** appears before startup configuration finishes. If you see an error, run **Check car** again before retrying.
 
 ![Option 4 shows the confirmation prompt, package verification, startup configuration and final installation message](linux_screenshots/Screenshot_20261220_103953.png)
 
-Press **Enter**, choose **0** and [restore the USB port](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#4-restore-phone-projection). Restart the car before plugging in your phone. With Hackura running and the car parked, hold **Sideview**, open **Phone & devices** and choose **Make main phone**.
+Press **Enter** and choose **0**. Continue to [Post-install setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup) to restore the USB port, add Hackura to Home and set up your phone.
 
 ## Uninstall
 
