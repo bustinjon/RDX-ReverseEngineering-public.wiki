@@ -8,7 +8,9 @@ Park the vehicle and keep the infotainment system powered. Leave both the phone 
 
 Write down the original settings before changing them. If a menu differs from the screenshots, stop and leave the other diagnostic settings alone.
 
-<!-- Photo 04 | Close-up of Back, Home and Sideview. -->
+Find the three buttons directly above the touchpad. From left to right, they’re **Back** (curved arrow), **Home** (house) and **Sideview** (rectangle).
+
+![Back, Home and Sideview buttons along the top edge of the touchpad](photos/touchpad-buttons.jpg)
 
 **A. Open Dealer Diagnostics.** Hold **Back + Home + Sideview** together until this screen appears. Release the buttons and select the lower option, **Detail Information & Setting**.
 
@@ -68,9 +70,11 @@ In **Developer Options**, select **USB debugging**. Note the current value. If i
 
 ### Connect the cable
 
-<!-- Photo 07 | Projection port and nearby console landmarks. -->
+Use the USB port immediately **to the right of AUX**, marked with phone and USB symbols. The black braided cable in the photo shows where to plug in. The port to the left of AUX is for charging only.
 
-Connect the laptop to the vehicle’s **Android Auto / CarPlay data port** and return to the Home screen. Run the following command.
+![Black cable plugged into the phone data port immediately to the right of AUX in the center console](photos/usb-data-port.jpg)
+
+Connect the laptop to that port and return to the Home screen. Run the following command.
 
 ```text
 adb devices
