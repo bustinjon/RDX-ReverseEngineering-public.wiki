@@ -1,8 +1,8 @@
 # Set up Hackura after installation
 
-[Getting started](https://github.com/jefflikesbagels/hackura-docs/wiki/Home) › [Head unit](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit) › **Post-install setup**
+[Getting started](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Home) › [Head unit](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Head-Unit) › **Post-install setup**
 
-Keep the car parked and your phone unplugged. Disconnect the laptop and [restore the USB port to CARPLAY](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#4-restore-phone-projection) before starting. Leave the phone disconnected until you reach the USB setup below.
+Keep the car parked and your phone unplugged. Disconnect the laptop and [restore the USB port to CARPLAY](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Head-Unit#4-restore-phone-projection) before starting. Leave the phone disconnected until you reach the USB setup below.
 
 [Add Hackura to Home](#add-hackura-to-home) · [Disable factory Android Auto](#disable-factory-android-auto) · [Turn off USB debugging](#turn-off-usb-debugging) · [Choose your main phone](#choose-your-main-phone) · [Go wireless](#go-wireless)
 
@@ -68,7 +68,7 @@ As the last check before pairing your phone with Hackura, open **Settings → Sy
 
 ## Choose your main phone
 
-1. Connect your unlocked phone with a USB data cable to the [phone projection port](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#connect-the-cable). Follow any first-use prompts on the phone.
+1. Connect your unlocked phone with a USB data cable to the [phone projection port](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Head-Unit#connect-the-cable). Follow any first-use prompts on the phone.
 2. If your phone was missing from the [factory Android Auto list](#disable-factory-android-auto), check again and select **Disable** for that phone. If the car offers **Never** for automatic startup, choose it.
 3. Open **Hackura** from Home if it doesn’t start automatically. In Hackura, **hold Sideview**, the rightmost of the three buttons above the touchpad. Select **Phone & devices** in the right column.
 
@@ -88,7 +88,7 @@ As the last check before pairing your phone with Hackura, open **Settings → Sy
 | **Wireless only** | Over Wi-Fi. Plugging in a cable alone won’t start Hackura. |
 | **Off** | Hackura ignores this phone. |
 
-For a wired check, select **USB only** or **USB + Wireless**, press **Back**, then unplug and reconnect the phone. Confirm that full-screen Android Auto opens and audio plays. If you changed **Enable Developer Option** in [Developer Diagnostics](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#check-usb-debugging) for the installation, you can now restore its original setting.
+For a wired check, select **USB only** or **USB + Wireless**, press **Back**, then unplug and reconnect the phone. Confirm that full-screen Android Auto opens and audio plays. If you changed **Enable Developer Option** in [Developer Diagnostics](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Head-Unit#check-usb-debugging) for the installation, you can now restore its original setting.
 
 If you only want USB, you’re done.
 
@@ -101,7 +101,7 @@ After the first USB setup, **start with a fresh Bluetooth pairing**, even if the
 3. **Power both off and back on.** Shut down the phone and turn the car fully off. Wait for the head unit to shut down. Turn the car and phone back on and wait for both to finish starting before pairing.
 4. **Pair again.** Turn on Bluetooth and Wi-Fi on the phone. In the car, choose **Settings → Connections → Bluetooth → + Connect New Device**. On the phone, choose **Pair new device** and select the car. Confirm the matching codes on both screens and wait for **Connected**.
 
-See the [illustrated unpairing and re-pairing steps](https://github.com/jefflikesbagels/hackura-docs/wiki/Bluetooth-Troubleshooting#1-remove-the-phone-from-the-car) if you need help finding these menus. Leave Hackura’s **Clear main phone** and **Reset all** controls alone.
+See the [illustrated unpairing and re-pairing steps](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Bluetooth-Troubleshooting#1-remove-the-phone-from-the-car) if you need help finding these menus. Leave Hackura’s **Clear main phone** and **Reset all** controls alone.
 
 ![Bluetooth device list with Connect New Device above the paired Pixel 8 Pro](images/bluetooth/paired-phones-and-connect-new-device.png)
 
@@ -128,7 +128,7 @@ Select the paired phone to review its functions. The example shows **Audio** and
 
 ## Customize Hackura
 
-Open the [settings guide](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings) to change [button shortcuts](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#buttons), review [phone modes](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#phones) or look up a [Developer option](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#developer).
+Open the [settings guide](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Hackura-Settings) to change [button shortcuts](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Hackura-Settings#buttons), review [phone modes](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Hackura-Settings#phones) or look up a [Developer option](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Hackura-Settings#developer).
 
 ## If something doesn’t work
 
@@ -137,8 +137,8 @@ Open the [settings guide](https://github.com/jefflikesbagels/hackura-docs/wiki/H
 | Factory Android Auto launches | Check **Disable** for this phone in the [factory device list](#disable-factory-android-auto). |
 | Phone charges but never appears | Check the data cable, projection port and **CARPLAY** USB mode. Return to Home and reconnect the phone. |
 | Hackura opens only when selected manually | Confirm the [main phone and connection mode](#choose-your-main-phone). |
-| USB works but wireless doesn’t | [Check Bluetooth and re-pair your phone](https://github.com/jefflikesbagels/hackura-docs/wiki/Bluetooth-Troubleshooting). |
+| USB works but wireless doesn’t | [Check Bluetooth and re-pair your phone](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Bluetooth-Troubleshooting). |
 
 ---
 
-[← Previous · Linux installation](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#after-installation) &nbsp; · &nbsp; [Next · Hackura settings →](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings)
+[← Previous · Linux installation](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#after-installation) &nbsp; · &nbsp; [Next · Hackura settings →](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Hackura-Settings)

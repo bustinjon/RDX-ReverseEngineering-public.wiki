@@ -2,7 +2,7 @@
 
 Hackura brings full-screen Android Auto to compatible Acura displays. Start with the [vehicle compatibility table](#vehicle-compatibility), then follow the guides in order.
 
-**Already installed?** Jump to [phone setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup), [Hackura settings](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings) or [troubleshooting](#troubleshooting).
+**Already installed?** Jump to [phone setup](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup), [Hackura settings](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Hackura-Settings) or [troubleshooting](#troubleshooting).
 
 ## Follow the guide
 
@@ -11,28 +11,28 @@ Hackura brings full-screen Android Auto to compatible Acura displays. Start with
 | Step | What to do |
 | --- | --- |
 | **1. [Getting started](#before-you-go-to-the-car)** | Check your model year, gather your cables and locate the car’s controls. |
-| **2. [Laptop setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup)** | Choose [Linux](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup) or [NixOS](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#nixos). Prepare the tools on Wi-Fi and check Android Debug Bridge (ADB). The [Windows guide](https://github.com/jefflikesbagels/hackura-docs/wiki/Windows-Setup) is coming soon. |
-| **3. [Connect to the head unit](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit)** | Select [ADB mode](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#1-select-adb-mode), [authorize the laptop](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#2-authorize-the-laptop) and confirm that the car appears in the device list. |
+| **2. [Laptop setup](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Laptop-Setup)** | Choose [Linux](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup) or [NixOS](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#nixos). Prepare the tools on Wi-Fi and check Android Debug Bridge (ADB). The [Windows guide](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Windows-Setup) is coming soon. |
+| **3. [Connect to the head unit](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Head-Unit)** | Select [ADB mode](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Head-Unit#1-select-adb-mode), [authorize the laptop](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Head-Unit#2-authorize-the-laptop) and confirm that the car appears in the device list. |
 
 ### Installation and phone setup
 
 | Guide | What to do |
 | --- | --- |
-| [Check the car on Linux](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#check-car) | If you’re only checking the car, [check compatibility](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#check-compatibility) and [restore phone projection](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#4-restore-phone-projection) when you finish. |
-| [Linux installation options](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#installation-options) | Choose either the manual steps (1–4) or [Auto full flow (option 5)](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#auto-full-flow-option-5). For a [manual install or update](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#install-or-update-an-existing-package), use your own trusted package. |
-| [Post-install setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup) | [Add Hackura to Home](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#add-hackura-to-home), [disable factory Android Auto](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#disable-factory-android-auto) for your phone and [turn off USB debugging](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#turn-off-usb-debugging). Then [connect by USB](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#choose-your-main-phone) before [going wireless](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#go-wireless). |
-| [Hackura settings](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings) | Adjust the display and touchpad, assign [buttons](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#buttons), choose [phone modes](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#phones) or look up [Developer options](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#developer). |
+| [Check the car on Linux](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#check-car) | If you’re only checking the car, [check compatibility](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#check-compatibility) and [restore phone projection](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Head-Unit#4-restore-phone-projection) when you finish. |
+| [Linux installation options](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#installation-options) | Choose either the manual steps (1–4) or [Auto full flow (option 5)](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#auto-full-flow-option-5). For a [manual install or update](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#install-or-update-an-existing-package), use your own trusted package. |
+| [Post-install setup](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup) | [Add Hackura to Home](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup#add-hackura-to-home), [disable factory Android Auto](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup#disable-factory-android-auto) for your phone and [turn off USB debugging](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup#turn-off-usb-debugging). Then [connect by USB](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup#choose-your-main-phone) before [going wireless](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup#go-wireless). |
+| [Hackura settings](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Hackura-Settings) | Adjust the display and touchpad, assign [buttons](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Hackura-Settings#buttons), choose [phone modes](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Hackura-Settings#phones) or look up [Developer options](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Hackura-Settings#developer). |
 
 ### Troubleshooting
 
 | What’s happening? | Where to start |
 | --- | --- |
-| The laptop can’t see the car | [Test ADB and try another cable, laptop or USB hub](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#troubleshoot-the-laptop-connection). Multiple users have reported this issue. It remains unresolved. |
-| The factory app opens or Hackura won’t start automatically | [Check the factory setting and main phone](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#if-something-doesnt-work). |
-| USB works but wireless stays on **ready** | [Troubleshoot Bluetooth and re-pair your phone](https://github.com/jefflikesbagels/hackura-docs/wiki/Bluetooth-Troubleshooting). |
-| Wireless connects but audio breaks up | [Review wireless and audio settings](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#wireless-and-audio). |
+| The laptop can’t see the car | [Test ADB and try another cable, laptop or USB hub](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Head-Unit#troubleshoot-the-laptop-connection). Multiple users have reported this issue. It remains unresolved. |
+| The factory app opens or Hackura won’t start automatically | [Check the factory setting and main phone](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup#if-something-doesnt-work). |
+| USB works but wireless stays on **ready** | [Troubleshoot Bluetooth and re-pair your phone](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Bluetooth-Troubleshooting). |
+| Wireless connects but audio breaks up | [Review wireless and audio settings](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Hackura-Settings#wireless-and-audio). |
 
-To remove Hackura and return to factory projection, follow the [Linux uninstall guide](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#uninstall).
+To remove Hackura and return to factory projection, follow the [Linux uninstall guide](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#uninstall).
 
 ## Vehicle compatibility
 
@@ -60,8 +60,8 @@ The touchpad and USB port photos show a **2023 Acura TLX** and may look differen
 
 ## Contribute
 
-Use the [photo and screenshot checklist](https://github.com/jefflikesbagels/hackura-docs/wiki/Photo-Checklist) to see which images the guide still needs.
+Use the [photo and screenshot checklist](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Photo-Checklist) to see which images the guide still needs.
 
 ---
 
-[Next · Set up your laptop →](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup)
+[Next · Set up your laptop →](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Laptop-Setup)

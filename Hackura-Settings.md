@@ -1,8 +1,8 @@
 # Hackura settings
 
-[Getting started](https://github.com/jefflikesbagels/hackura-docs/wiki/Home) › [Post-install setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup) › **Settings**
+[Getting started](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Home) › [Post-install setup](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup) › **Settings**
 
-With the car parked and Hackura open, **hold Sideview**. It’s the rectangular button to the right of Home [above the touchpad](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#1-select-adb-mode). Press **Back** to return from a submenu or leave settings.
+With the car parked and Hackura open, **hold Sideview**. It’s the rectangular button to the right of Home [above the touchpad](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Head-Unit#1-select-adb-mode). Press **Back** to return from a submenu or leave settings.
 
 This guide follows **0.9-T400**. The version appears in the upper-right corner. **AA** means Android Auto. In the menus, **Honda** refers to the car’s built-in system, including on an Acura.
 
@@ -14,7 +14,7 @@ This guide follows **0.9-T400**. The version appears in the upper-right corner. 
 | End a wireless session | [Main screen](#main-screen) → turn **Wireless Android Auto** off. |
 | Change what Sideview or Talk does | [Buttons](#buttons) → choose a short press or a hold. |
 | Make map guidance quieter than music | [Main screen](#main-screen) → enable **Separate navigation volume**. |
-| Fix a wireless connection that stays on **ready** | [Check Bluetooth and re-pair your phone](https://github.com/jefflikesbagels/hackura-docs/wiki/Bluetooth-Troubleshooting). |
+| Fix a wireless connection that stays on **ready** | [Check Bluetooth and re-pair your phone](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Bluetooth-Troubleshooting). |
 | Check a wireless audio issue | [Developer](#wireless-and-audio) → review **Audio stutter fix**. |
 
 ## Main screen
@@ -70,7 +70,7 @@ A **press** is a quick tap. A **hold** is a long press. The side-panel button is
 
 ## Phones
 
-Open **Phone & devices** from the main screen. For a first connection, follow [Choose your main phone](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#choose-your-main-phone). Keep [factory Android Auto disabled](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#disable-factory-android-auto) for phones you want Hackura to handle.
+Open **Phone & devices** from the main screen. For a first connection, follow [Choose your main phone](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup#choose-your-main-phone). Keep [factory Android Auto disabled](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup#disable-factory-android-auto) for phones you want Hackura to handle.
 
 ![Phone and devices showing the last plugged-in phone set to USB plus Wireless and the Clear main phone control](images/settings/main-phone-usb-and-wireless.png)
 
@@ -83,7 +83,7 @@ Open **Phone & devices** from the main screen. For a first connection, follow [C
 | **Wireless only** | No | Yes |
 | **Off** | No | No |
 
-Wireless also requires **Wireless Android Auto** on the main screen and an active [Bluetooth connection to the car](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#go-wireless). Turning a phone **Off** makes Hackura ignore it. It doesn’t re-enable factory Android Auto.
+Wireless also requires **Wireless Android Auto** on the main screen and an active [Bluetooth connection to the car](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup#go-wireless). Turning a phone **Off** makes Hackura ignore it. It doesn’t re-enable factory Android Auto.
 
 | Control | When to use it |
 | --- | --- |
@@ -138,4 +138,4 @@ Open **Hackura settings → Developer**. This is Hackura’s own menu. Leave the
 
 ---
 
-[← Previous · Post-install setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup) &nbsp; · &nbsp; [Next · Wireless troubleshooting →](https://github.com/jefflikesbagels/hackura-docs/wiki/Bluetooth-Troubleshooting)
+[← Previous · Post-install setup](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup) &nbsp; · &nbsp; [Next · Wireless troubleshooting →](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Bluetooth-Troubleshooting)

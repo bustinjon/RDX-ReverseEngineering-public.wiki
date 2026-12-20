@@ -1,10 +1,10 @@
 # Wireless Android Auto won’t connect
 
-[Post-install setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup) › **Bluetooth troubleshooting**
+[Post-install setup](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup) › **Bluetooth troubleshooting**
 
 Use this guide if Hackura works over USB but stays on **ready** when you unplug the cable, or if the car no longer reconnects to your phone over Bluetooth. Hackura uses Bluetooth to start the wireless connection.
 
-Park the car and unplug your phone. If you’ve never connected it by USB, complete [first-time phone setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#choose-your-main-phone) first.
+Park the car and unplug your phone. If you’ve never connected it by USB, complete [first-time phone setup](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup#choose-your-main-phone) first.
 
 **Just installed Hackura?** After your first USB connection, [start with a fresh pairing](#1-remove-the-phone-from-the-car). Users report the best results when they remove both saved entries, power the phone and car off and back on, then pair again. If wireless previously worked, try the quick checks below first.
 
@@ -60,8 +60,8 @@ Keep the USB cable unplugged. Power the phone off and turn the car fully off. Wa
 
 ## 5. Test wireless projection
 
-- In the car’s **Settings → Connections → Android Auto**, check that the phone still shows [Disable](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#disable-factory-android-auto). Keep Bluetooth on.
-- In Hackura, confirm the [phone’s connection mode](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#phones) still allows wireless use. Set **Wireless Android Auto** to **ON**.
+- In the car’s **Settings → Connections → Android Auto**, check that the phone still shows [Disable](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup#disable-factory-android-auto). Keep Bluetooth on.
+- In Hackura, confirm the [phone’s connection mode](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Hackura-Settings#phones) still allows wireless use. Set **Wireless Android Auto** to **ON**.
 - Leave the USB cable unplugged. Confirm that full-screen Android Auto opens and audio plays. On the next start, check that it reconnects without a cable.
 
 ## If it still doesn’t work
@@ -70,13 +70,13 @@ Keep the USB cable unplugged. Power the phone off and turn the car fully off. Wa
 | --- | --- |
 | Car or phone doesn’t appear during pairing | Keep both pairing screens open, refresh the list and check that another phone hasn’t connected. |
 | Bluetooth connects but Hackura stays on **ready** | Switch wireless off and on once with Bluetooth connected. If needed, choose **USB + Wireless**, reconnect over USB, confirm the main phone and retry without the cable. |
-| Factory Android Auto opens | Recheck the [factory setting for that phone](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#disable-factory-android-auto). |
-| Projection starts but audio breaks up | Pairing succeeded. See [Wireless and audio](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#wireless-and-audio) before deleting the pairing again. |
+| Factory Android Auto opens | Recheck the [factory setting for that phone](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup#disable-factory-android-auto). |
+| Projection starts but audio breaks up | Pairing succeeded. See [Wireless and audio](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Hackura-Settings#wireless-and-audio) before deleting the pairing again. |
 
 If the issue persists, note the phone model, Android version, Hackura version, whether USB works and the last status you saw. Use **Developer → Save logs** soon after the problem occurs. Review logs for personal details before sharing them.
 
-[Back to wireless setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#go-wireless)
+[Back to wireless setup](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup#go-wireless)
 
 ---
 
-[← Previous · Hackura settings](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings) &nbsp; · &nbsp; [Next · Optional photo checklist →](https://github.com/jefflikesbagels/hackura-docs/wiki/Photo-Checklist)
+[← Previous · Hackura settings](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Hackura-Settings) &nbsp; · &nbsp; [Next · Optional photo checklist →](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Photo-Checklist)

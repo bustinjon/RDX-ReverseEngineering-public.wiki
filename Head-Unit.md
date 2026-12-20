@@ -1,8 +1,8 @@
 # Connect to the head unit
 
-[Getting started](https://github.com/jefflikesbagels/hackura-docs/wiki/Home) › [Laptop setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup) › **3 of 3**
+[Getting started](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Home) › [Laptop setup](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Laptop-Setup) › **3 of 3**
 
-Park the vehicle and keep the infotainment system powered. Leave both the phone and laptop unplugged. Use the terminal you prepared during [laptop setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup).
+Park the vehicle and keep the infotainment system powered. Leave both the phone and laptop unplugged. Use the terminal you prepared during [laptop setup](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Laptop-Setup).
 
 ## 1. Select ADB mode
 
@@ -105,7 +105,7 @@ Continue only when there’s one entry with the status **device**. The first col
 | List is empty | Recheck ADB mode, the projection port and the cable. Try a known data cable. |
 | `unauthorized` | Return to Home and look for the approval prompt. Reconnect the cable if needed. |
 | `offline` | Wait for the display to finish starting up, reconnect and repeat the check. |
-| `no permissions` | Check your Linux host’s USB permissions. See [NixOS setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#nixos) if applicable. |
+| `no permissions` | Check your Linux host’s USB permissions. See [NixOS setup](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#nixos) if applicable. |
 | Several entries | Unplug other devices and close emulators before continuing. |
 
 **Confirm that the head unit responds.** With just the car connected, run these read-only commands one at a time.
@@ -127,9 +127,9 @@ After each change, repeat `adb devices`. Once the head unit appears as `device`,
 
 If you stop here, [restore the USB mode](#4-restore-phone-projection) before leaving the car.
 
-**Using the T400 Linux kit?** Leave the laptop connected and [return to the Linux installation options](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#installation-options). To read the head unit details with ADB only, continue below.
+**Using the T400 Linux kit?** Leave the laptop connected and [return to the Linux installation options](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#installation-options). To read the head unit details with ADB only, continue below.
 
-[Next · Linux installation options →](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#installation-options)
+[Next · Linux installation options →](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#installation-options)
 
 ## 3. Read the head unit details
 
@@ -157,7 +157,7 @@ Record any differences as shown. If the screen command prints two sizes, use the
 2. Hold **Back + Home + Sideview**, select **Detail Information & Setting**, then hold the three buttons again.
 3. Open **USB Mode Switch** and restore the original port setting, usually **CARPLAY**. Return to Home.
 
-**Just installed Hackura?** Leave the phone unplugged and continue to [post-install setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup). You’ll [turn off USB debugging](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#turn-off-usb-debugging) just before pairing your phone.
+**Just installed Hackura?** Leave the phone unplugged and continue to [post-install setup](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup). You’ll [turn off USB debugging](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup#turn-off-usb-debugging) just before pairing your phone.
 
 **Only checking the car or uninstalling?** If you turned USB debugging on, open **Settings → System → About → Developer Options → USB debugging** and select **Off**. If you changed **Enable Developer Option**, restore its original state as well. Reconnect your phone to the projection port and confirm it works as it did before.
 
@@ -167,4 +167,4 @@ If you already restored phone projection, [reconnect in ADB mode](#1-select-adb-
 
 ---
 
-[← Previous · Linux](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#connect-the-laptop) &nbsp; · &nbsp; [← Previous · Windows](https://github.com/jefflikesbagels/hackura-docs/wiki/Windows-Setup) &nbsp; · &nbsp; [Next · Linux installation options →](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#installation-options)
+[← Previous · Linux](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#connect-the-laptop) &nbsp; · &nbsp; [← Previous · Windows](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Windows-Setup) &nbsp; · &nbsp; [Next · Linux installation options →](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#installation-options)

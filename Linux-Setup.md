@@ -1,6 +1,8 @@
 # Linux setup
 
-[Getting started](https://github.com/jefflikesbagels/hackura-docs/wiki/Home) › [Laptop setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup) › **Linux**
+> **Linux kit coming soon.** The T400 Linux kit shown in this guide is not on the [Releases page](https://github.com/bustinjon/RDX-ReverseEngineering-public/releases/latest) yet. Only the Windows kit is available to download today.
+
+[Getting started](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Home) › [Laptop setup](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Laptop-Setup) › **Linux**
 
 Set up Android Debug Bridge (ADB) on Wi-Fi before going to the car. ADB lets your laptop communicate with the head unit over USB.
 
@@ -85,9 +87,9 @@ If you select **1 · Check car** before setup, you may see the prompt below. On 
 
 ### Connect the laptop
 
-Take the laptop to the parked car and unplug your phone. Follow [Select ADB mode](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#1-select-adb-mode) and [Authorize the laptop](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#2-authorize-the-laptop). When `adb devices` shows one entry marked `device`, leave the cable connected and return here.
+Take the laptop to the parked car and unplug your phone. Follow [Select ADB mode](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Head-Unit#1-select-adb-mode) and [Authorize the laptop](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Head-Unit#2-authorize-the-laptop). When `adb devices` shows one entry marked `device`, leave the cable connected and return here.
 
-[← Previous · Laptop setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup) &nbsp; · &nbsp; [Next · Connect to the head unit →](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit)
+[← Previous · Laptop setup](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Laptop-Setup) &nbsp; · &nbsp; [Next · Connect to the head unit →](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Head-Unit)
 
 ## Installation options
 
@@ -100,7 +102,7 @@ The T400 menu offers two ways to install Hackura. You only need one.
 
 Choose **1 · Check car**.
 
-Look for **Car connected**. The utility can display **Honda head unit** even when connected to an Acura. **Hackura is not installed** is expected on a first connection. If the car isn’t detected, [confirm the head unit responds to ADB and try alternate USB connections](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#troubleshoot-the-laptop-connection) before continuing.
+Look for **Car connected**. The utility can display **Honda head unit** even when connected to an Acura. **Hackura is not installed** is expected on a first connection. If the car isn’t detected, [confirm the head unit responds to ADB and try alternate USB connections](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Head-Unit#troubleshoot-the-laptop-connection) before continuing.
 
 ![Option 1 confirms the head unit is connected and shows the current Hackura and Wi-Fi status](images/linux/check-car-connected.png)
 
@@ -110,10 +112,10 @@ Press **Enter**, then choose **2 · Compatibility**. The utility compares the de
 
 ![Option 2 shows a matching Acura gen1CBD_HS head unit and a 1920 by 720 display](images/linux/head-unit-compatibility-match.png)
 
-- **This head unit matches a tested head unit** means the profile checks passed. Confirm your model year in the [vehicle matrix](https://github.com/jefflikesbagels/hackura-docs/wiki/Home#vehicle-compatibility).
+- **This head unit matches a tested head unit** means the profile checks passed. Confirm your model year in the [vehicle matrix](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Home#vehicle-compatibility).
 - **Differences or missing results** mean stop. Keep the report for troubleshooting. Check for personal details before sharing it.
 
-**Only checking your car?** Press **Enter**, choose **0** and [restore phone projection](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#4-restore-phone-projection). You’re done.
+**Only checking your car?** Press **Enter**, choose **0** and [restore phone projection](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Head-Unit#4-restore-phone-projection). You’re done.
 
 ## Build the Hackura app
 
@@ -125,7 +127,7 @@ Press **Enter**, then choose **3 - Build from car**. The utility extracts the pl
 
 Use **4 · Install / Update** only after a match and with your own trusted package already in `installer/app/`. You need `hackura.apk`, `build.json` and the corresponding `known-builds.json`. If those files are missing, stop here.
 
-1. Keep the vehicle parked, phone unplugged and laptop connected in ADB mode. On the car, go to **Settings → Connections → Android Auto**, choose your phone and [select **Disable**](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#disable-factory-android-auto) to prevent the factory receiver competing with Hackura.
+1. Keep the vehicle parked, phone unplugged and laptop connected in ADB mode. On the car, go to **Settings → Connections → Android Auto**, choose your phone and [select **Disable**](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup#disable-factory-android-auto) to prevent the factory receiver competing with Hackura.
 2. Choose **4** and check the build label. The utility grants access to secure settings and enables an accessibility service for automatic startup. Enter **Y** only if you accept those changes.
 3. Wait for **Hackura T400 is installed** or the equivalent message for your build. **App installed and verified** appears before startup configuration finishes. If you see an error, run **Check car** again before retrying.
 
@@ -145,22 +147,22 @@ Once you see the installation message, skip to [After installation](#after-insta
 
 ## After installation
 
-After either method succeeds, press **Enter** and choose **0**. Continue to [Post-install setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup) to restore the USB port, add Hackura to Home and set up your phone.
+After either method succeeds, press **Enter** and choose **0**. Continue to [Post-install setup](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup) to restore the USB port, add Hackura to Home and set up your phone.
 
-[← Installation options](#installation-options) &nbsp; · &nbsp; [Next · Post-install setup →](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup)
+[← Installation options](#installation-options) &nbsp; · &nbsp; [Next · Post-install setup →](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup)
 
 ## Uninstall
 
 This is a separate procedure for removing Hackura. Skip it if you want to keep using the app.
 
-1. Reconnect the laptop in [ADB mode](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#1-select-adb-mode), leave the phone unplugged and confirm the connection with **1 · Check car**.
+1. Reconnect the laptop in [ADB mode](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Head-Unit#1-select-adb-mode), leave the phone unplugged and confirm the connection with **1 · Check car**.
 2. Choose **7 · Uninstall**. Read the prompt and enter **Y** if you want to remove Hackura.
 3. If prompted, turn **Wireless Android Auto** off in Hackura settings. Confirm on the laptop only after the car displays **Off**.
 4. Wait for **Hackura is removed and the car settings it changed are back**. Press **Enter** and choose **0**.
 
 ![Option 7 asks for confirmation, restores Wi-Fi settings and reports that Hackura was removed](images/linux/uninstall-and-restore-settings.png)
 
-[Restore the USB port](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#4-restore-phone-projection), re-enable your phone in **Settings → Connections → Android Auto** and restart the car. Check that factory projection works again.
+[Restore the USB port](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Head-Unit#4-restore-phone-projection), re-enable your phone in **Settings → Connections → Android Auto** and restart the car. Check that factory projection works again.
 
 [Back to the menu](#run-the-linux-utility)
 
@@ -168,8 +170,8 @@ This is a separate procedure for removing Hackura. Skip it if you want to keep u
 
 **Laptop setup**
 
-[← Previous · Laptop setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup) &nbsp; · &nbsp; [Next · Connect to the head unit →](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit)
+[← Previous · Laptop setup](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Laptop-Setup) &nbsp; · &nbsp; [Next · Connect to the head unit →](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Head-Unit)
 
 **Installation**
 
-[← Previous · Head unit](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#2-authorize-the-laptop) &nbsp; · &nbsp; [Next · Post-install setup →](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup)
+[← Previous · Head unit](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Head-Unit#2-authorize-the-laptop) &nbsp; · &nbsp; [Next · Post-install setup →](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup)
