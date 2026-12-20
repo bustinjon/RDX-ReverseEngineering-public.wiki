@@ -24,7 +24,7 @@ The walkthrough follows the controls and menus of the **2019 and 2021 Acura RDX*
 | Step | What you’ll do | When you’re ready to move on |
 | --- | --- | --- |
 | 1 · [Getting started](#before-you-go-to-the-car) | Gather your equipment and identify the controls. | You can locate the three buttons and the phone projection port. |
-| 2 · [Set up your laptop](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup) | Get Android Debug Bridge (ADB) working on Windows, Linux or NixOS. | The terminal prints the ADB version. |
+| 2 · [Set up your laptop](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup) | Set up ADB on [Linux](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup), including [NixOS](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#nixos). [Windows](https://github.com/jefflikesbagels/hackura-docs/wiki/Windows-Setup) instructions are coming soon. | The terminal prints the ADB version. |
 | 3 · [Connect to the head unit](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit) | Select USB mode, authorize the laptop and check the display. | You’ve recorded the results and confirmed phone projection works again. |
 
 ## Before you go to the car

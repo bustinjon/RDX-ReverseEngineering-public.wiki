@@ -2,7 +2,7 @@
 
 [Getting started](https://github.com/jefflikesbagels/hackura-docs/wiki/Home) › [Laptop setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup) › **3 of 3**
 
-Park the vehicle and keep the infotainment system powered. Leave both the phone and laptop unplugged. Use the terminal you prepared during [laptop setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup#check-your-setup).
+Park the vehicle and keep the infotainment system powered. Leave both the phone and laptop unplugged. Use the terminal you prepared during [laptop setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup).
 
 ## 1. Select ADB mode
 
@@ -87,7 +87,7 @@ Continue only when there’s one entry with the status **device**. The first col
 | List is empty | Recheck ADB mode, the projection port and the cable. Try a known data cable. |
 | `unauthorized` | Return to Home and look for the approval prompt. Reconnect the cable if needed. |
 | `offline` | Wait for the display to finish starting up, reconnect and repeat the check. |
-| `no permissions` | Check your Linux host’s USB permissions. See [NixOS setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup#nixos) if applicable. |
+| `no permissions` | Check your Linux host’s USB permissions. See [NixOS setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#nixos) if applicable. |
 | Several entries | Unplug other devices and close emulators before continuing. |
 
 If you stop here, [restore the USB mode](#4-restore-phone-projection) before leaving the car.

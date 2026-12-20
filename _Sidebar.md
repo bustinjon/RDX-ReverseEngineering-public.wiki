@@ -7,7 +7,7 @@
 **Quick links**
 
 - [Vehicle compatibility](https://github.com/jefflikesbagels/hackura-docs/wiki/Home#vehicle-compatibility)
-- [Windows](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup#windows-10-or-11) · [Linux](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup#linux) · [NixOS](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup#nixos)
+- [Windows](https://github.com/jefflikesbagels/hackura-docs/wiki/Windows-Setup) · [Linux](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup) · [NixOS](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#nixos)
 - [USB mode](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#1-select-adb-mode)
 - [Check USB debugging](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#check-usb-debugging)
 - [Restore phone projection](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#4-restore-phone-projection)
