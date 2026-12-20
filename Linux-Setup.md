@@ -89,6 +89,13 @@ Take the laptop to the parked car and unplug your phone. Follow [Select ADB mode
 
 [← Previous · Laptop setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup) &nbsp; · &nbsp; [Next · Connect to the head unit →](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit)
 
+## Installation options
+
+The T400 menu offers two ways to install Hackura. You only need one.
+
+- **Manual (options 1–4)** lets you review the result of each step separately. Start with [Check car](#check-car).
+- **[Auto full flow (option 5)](#auto-full-flow-option-5)** combines steps 1–4 in one run. Skip this option if you’ve already completed the manual installation.
+
 ## Check car
 
 Choose **1 · Check car**.
@@ -116,7 +123,7 @@ Press **Enter**, then choose **3 - Build from car**. The utility extracts the pl
 
 ## Install or update an existing package
 
-Use **4 · Install / Update** only after a match and with your own trusted package already in `installer/app/`. You need `hackura.apk`, `build.json` and the corresponding `known-builds.json`. If those files are missing, stop here. This guide covers an existing package.
+Use **4 · Install / Update** only after a match and with your own trusted package already in `installer/app/`. You need `hackura.apk`, `build.json` and the corresponding `known-builds.json`. If those files are missing, stop here.
 
 1. Keep the vehicle parked, phone unplugged and laptop connected in ADB mode. On the car, go to **Settings → Connections → Android Auto**, choose your phone and [select **Disable**](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#disable-factory-android-auto) to prevent the factory receiver competing with Hackura.
 2. Choose **4** and check the build label. The utility grants access to secure settings and enables an accessibility service for automatic startup. Enter **Y** only if you accept those changes.
@@ -124,9 +131,23 @@ Use **4 · Install / Update** only after a match and with your own trusted packa
 
 ![Option 4 shows the confirmation prompt, package verification, startup configuration and final installation message](images/linux/installation-complete.png)
 
-Press **Enter** and choose **0**. Continue to [Post-install setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup) to restore the USB port, add Hackura to Home and set up your phone.
+Once you see the installation message, skip to [After installation](#after-installation).
 
-[← Previous · Check compatibility](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#check-compatibility) &nbsp; · &nbsp; [Next · Post-install setup →](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup)
+## Auto full flow (option 5)
+
+**Compatibility check (2/4).** The last line confirms that the head unit matches a tested profile. Installation is still in progress.
+
+![Option 5 at step 2 of 4, showing a matching Acura head unit and a 1920 by 720 display](images/linux/auto-flow-compatibility.png)
+
+**Installation complete.** Look for `AUTO COMPLETE: Steps 1-4 all succeeded.` If the run stops early, record the step number and error message. Wait for a successful installation before setting up your phone.
+
+![The terminal reports AUTO COMPLETE and confirms that all four steps succeeded](images/linux/auto-flow-complete.png)
+
+## After installation
+
+After either method succeeds, press **Enter** and choose **0**. Continue to [Post-install setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup) to restore the USB port, add Hackura to Home and set up your phone.
+
+[← Installation options](#installation-options) &nbsp; · &nbsp; [Next · Post-install setup →](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup)
 
 ## Uninstall
 

@@ -127,9 +127,9 @@ After each change, repeat `adb devices`. Once the head unit appears as `device`,
 
 If you stop here, [restore the USB mode](#4-restore-phone-projection) before leaving the car.
 
-**Using the T400 Linux kit?** Leave the laptop connected and [return to Check car](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#check-car). For a manual check, continue below.
+**Using the T400 Linux kit?** Leave the laptop connected and [return to the Linux installation options](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#installation-options). To read the head unit details with ADB only, continue below.
 
-[Next · Check car on Linux →](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#check-car)
+[Next · Linux installation options →](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#installation-options)
 
 ## 3. Read the head unit details
 
@@ -153,15 +153,18 @@ Record any differences as shown. If the screen command prints two sizes, use the
 
 ## 4. Restore phone projection
 
-1. Disconnect the laptop. If you turned USB debugging on, return to **Settings → System → About → Developer Options → USB debugging** and restore **Off**.
-2. Hold **Back + Home + Sideview**, select the bottom option, then hold the three buttons again.
-3. Open **USB Mode Switch** and restore the original port setting. If you changed **Enable Developer Option**, restore its original state as well.
-4. Return to Home. Reconnect your phone to the projection port and confirm it works as it did before.
+1. Disconnect the laptop and leave the phone unplugged.
+2. Hold **Back + Home + Sideview**, select **Detail Information & Setting**, then hold the three buttons again.
+3. Open **USB Mode Switch** and restore the original port setting, usually **CARPLAY**. Return to Home.
+
+**Just installed Hackura?** Leave the phone unplugged and continue to [post-install setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup). You’ll [turn off USB debugging](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#turn-off-usb-debugging) just before pairing your phone.
+
+**Only checking the car or uninstalling?** If you turned USB debugging on, open **Settings → System → About → Developer Options → USB debugging** and select **Off**. If you changed **Enable Developer Option**, restore its original state as well. Reconnect your phone to the projection port and confirm it works as it did before.
 
 **CARPLAY controls both Android Auto and Apple CarPlay** on the documented RDX units. If Android Auto worked before and now the phone only charges, check that you restored **CARPLAY**. There is no separate Android Auto option in this menu.
 
-If you already restored phone projection, [reconnect in ADB mode](#1-select-adb-mode) before running **Check car**. If Hackura is already installed, go to [post-install setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup).
+If you already restored phone projection, [reconnect in ADB mode](#1-select-adb-mode) before running **Check car**.
 
 ---
 
-[← Previous · Linux](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#check-your-setup) &nbsp; · &nbsp; [← Previous · Windows](https://github.com/jefflikesbagels/hackura-docs/wiki/Windows-Setup) &nbsp; · &nbsp; [Next · Check car on Linux →](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#check-car)
+[← Previous · Linux](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#connect-the-laptop) &nbsp; · &nbsp; [← Previous · Windows](https://github.com/jefflikesbagels/hackura-docs/wiki/Windows-Setup) &nbsp; · &nbsp; [Next · Linux installation options →](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#installation-options)

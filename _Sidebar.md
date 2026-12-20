@@ -12,14 +12,16 @@
 **Installation on Linux**
 
 - [Run hackura.sh](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#run-the-linux-utility)
+- [Installation options](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#installation-options)
 - [Check car](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#check-car) · [Compatibility](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#check-compatibility)
-- [Install or update](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#install-or-update-an-existing-package)
+- [Manual install](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#install-or-update-an-existing-package) · [Auto full flow (5)](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#auto-full-flow-option-5)
 - [Restore phone projection](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#4-restore-phone-projection)
 
 **[Post-install setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup)**
 
 - [Add Hackura to Home](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#add-hackura-to-home)
 - [Disable factory Android Auto](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#disable-factory-android-auto)
+- [Turn off USB debugging](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#turn-off-usb-debugging)
 - [Choose your main phone](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#choose-your-main-phone)
 - [Go wireless](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#go-wireless)
 

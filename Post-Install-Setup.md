@@ -4,7 +4,7 @@
 
 Keep the car parked and your phone unplugged. Disconnect the laptop and [restore the USB port to CARPLAY](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#4-restore-phone-projection) before starting. Leave the phone disconnected until you reach the USB setup below.
 
-[Add Hackura to Home](#add-hackura-to-home) · [Disable factory Android Auto](#disable-factory-android-auto) · [Choose your main phone](#choose-your-main-phone) · [Go wireless](#go-wireless)
+[Add Hackura to Home](#add-hackura-to-home) · [Disable factory Android Auto](#disable-factory-android-auto) · [Turn off USB debugging](#turn-off-usb-debugging) · [Choose your main phone](#choose-your-main-phone) · [Go wireless](#go-wireless)
 
 ## Add Hackura to Home
 
@@ -56,13 +56,21 @@ There are two separate settings. **Acura’s setting** controls whether the fact
 
 ![Android Auto Devices showing Disable beside the Pixel 8 Pro](images/post-install/factory-android-auto-disabled.png)
 
-If your phone isn’t listed, connect it by USB once, then check the list again. If the car offers **Never** for automatic startup, choose it for that phone. Unplug the phone before restarting the car.
+If your phone isn’t listed, leave it unplugged for now. Check the list again when you [connect by USB](#choose-your-main-phone).
+
+## Turn off USB debugging
+
+Power the car off and back on with the phone unplugged. Wait for Home to appear.
+
+As the last check before pairing your phone with Hackura, open **Settings → System → About → Developer Options → USB debugging** on the **head unit**. Select **Off** on the right. Leave **USB Mode Switch** set to **CARPLAY**.
+
+![Head unit USB debugging screen with Off highlighted in orange on the right](images/post-install/usb-debugging-off.png)
 
 ## Choose your main phone
 
-1. Power the car off and back on. Wait for Home to appear.
-2. Connect your unlocked phone with a USB data cable to the [phone projection port](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#connect-the-cable). Follow any first-use prompts on the phone. Open **Hackura** from Home if it doesn’t start automatically.
-3. With Hackura open, **hold Sideview**, the rightmost of the three buttons above the touchpad. Select **Phone & devices** in the right column.
+1. Connect your unlocked phone with a USB data cable to the [phone projection port](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#connect-the-cable). Follow any first-use prompts on the phone.
+2. If your phone was missing from the [factory Android Auto list](#disable-factory-android-auto), check again and select **Disable** for that phone. If the car offers **Never** for automatic startup, choose it.
+3. Open **Hackura** from Home if it doesn’t start automatically. In Hackura, **hold Sideview**, the rightmost of the three buttons above the touchpad. Select **Phone & devices** in the right column.
 
 ![Phone and devices highlighted in the right column of Hackura settings](images/post-install/select-phone-and-devices.png)
 
@@ -80,7 +88,9 @@ If your phone isn’t listed, connect it by USB once, then check the list again.
 | **Wireless only** | Over Wi-Fi. Plugging in a cable alone won’t start Hackura. |
 | **Off** | Hackura ignores this phone. |
 
-For a wired check, select **USB only** or **USB + Wireless**, press **Back**, then unplug and reconnect the phone. Confirm that full-screen Android Auto opens and audio plays. If you only want USB, you’re done.
+For a wired check, select **USB only** or **USB + Wireless**, press **Back**, then unplug and reconnect the phone. Confirm that full-screen Android Auto opens and audio plays. If you changed **Enable Developer Option** in [Developer Diagnostics](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#check-usb-debugging) for the installation, you can now restore its original setting.
+
+If you only want USB, you’re done.
 
 ## Go wireless
 
@@ -131,4 +141,4 @@ Open the [settings guide](https://github.com/jefflikesbagels/hackura-docs/wiki/H
 
 ---
 
-[← Previous · Install or update](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#install-or-update-an-existing-package) &nbsp; · &nbsp; [Next · Hackura settings →](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings)
+[← Previous · Linux installation](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#after-installation) &nbsp; · &nbsp; [Next · Hackura settings →](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings)
