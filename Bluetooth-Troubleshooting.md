@@ -15,7 +15,7 @@ Park the car and unplug your phone. If you’ve never connected it by USB, compl
 3. In **Hackura settings**, switch **Wireless Android Auto** off and back on. If wireless projection starts, you’re done.
 4. In the car, open **Settings → Connections → Bluetooth**. Confirm Bluetooth is **On** and try connecting your phone. If another phone connects first, temporarily turn off Bluetooth on that phone.
 
-![Bluetooth switched on in the car’s Connections menu](images/post-install/connections-bluetooth.png)
+![Bluetooth switched on in the car’s Connections menu](images/bluetooth/connections-bluetooth-enabled.png)
 
 If the phone won’t reconnect or Hackura still waits on **ready**, remove the saved pairing on **both** sides and pair again. Keep **Clear main phone** and **Reset all** untouched. Those controls change Hackura settings, not the car’s Bluetooth pairing.
 
@@ -23,19 +23,19 @@ If the phone won’t reconnect or Hackura still waits on **ready**, remove the s
 
 On the car’s **Bluetooth** screen, select the saved phone you want to reconnect. The example uses a **Pixel 8 Pro**. If your phone isn’t listed, [skip to the phone](#2-forget-the-car-on-your-phone).
 
-![Bluetooth saved devices with Pixel 8 Pro highlighted below Connect New Device](images/post-install/connections-bluetooth-devices.png)
+![Bluetooth saved devices with Pixel 8 Pro highlighted below Connect New Device](images/bluetooth/paired-phones-and-connect-new-device.png)
 
 On the screen with the phone’s name at the top left, select **Options** in the upper-right corner.
 
-![The selected phone’s Audio and Phone settings with Options highlighted at the top right](images/post-install/connections-bluetooth-device-options.png)
+![The selected phone’s Audio and Phone settings with Options highlighted at the top right](images/bluetooth/phone-audio-and-call-options.png)
 
 Select **Delete Device**.
 
-![Delete Device highlighted in the Options menu](images/bluetooth/connections-bluetooth-device-delete.png)
+![Delete Device highlighted in the Options menu](images/bluetooth/delete-device-menu.png)
 
 Check the phone name in the confirmation message. Select **Delete** if it matches. Otherwise, choose **Cancel** and select the correct phone. Return to the saved devices list and confirm the entry is gone.
 
-![Delete Device prompt asking whether to delete Pixel 8 Pro from Bluetooth Saved Devices, with Cancel and Delete buttons](images/bluetooth/connections-bluetooth-device-delete-yes.png)
+![Delete Device prompt asking whether to delete Pixel 8 Pro from Bluetooth Saved Devices, with Cancel and Delete buttons](images/bluetooth/confirm-device-removal.png)
 
 ## 2. Forget the car on your phone
 

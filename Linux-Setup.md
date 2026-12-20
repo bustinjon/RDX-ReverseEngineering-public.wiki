@@ -73,7 +73,7 @@ chmod +x ./hackura.sh
 
 Look for **Hackura Tester Kit (T400) - Linux**. At **Choose an option [0-9]**, enter a number and press **Enter**. When an action finishes, press **Enter** to return to the menu. Choose **0** to exit.
 
-![The extracted T400 folder and the numbered Linux menu after running ./hackura.sh](linux_screenshots/Screenshot_20261220_103418.png)
+![The extracted T400 folder and the numbered Linux menu after running ./hackura.sh](images/linux/t400-utility-menu.png)
 
 ### Prepare the tools on Wi-Fi
 
@@ -81,7 +81,7 @@ Choose **6 · Setup toolchain** to check for PowerShell, Java 17 and the Android
 
 If you select **1 · Check car** before setup, you may see the prompt below. On a standard x86-64 Linux laptop, enter **Y** to download the listed tools into the kit’s `prereqs/` folder or **n** to cancel. On **NixOS**, cancel and check that you launched the kit from the [Nix shell](#nixos).
 
-![Check car detects missing prerequisites and asks whether to download them](linux_screenshots/Screenshot_20261220_103534.png)
+![Check car detects missing prerequisites and asks whether to download them](images/linux/missing-prerequisites-prompt.png)
 
 ### Connect the laptop
 
@@ -95,13 +95,13 @@ Choose **1 · Check car**.
 
 Look for **Car connected**. The utility can display **Honda head unit** even when connected to an Acura. **Hackura is not installed** is expected on a first connection. If the car isn’t detected, [confirm the head unit responds to ADB and try alternate USB connections](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#troubleshoot-the-laptop-connection) before continuing.
 
-![Option 1 confirms the head unit is connected and shows the current Hackura and Wi-Fi status](linux_screenshots/Screenshot_20261220_103737.png)
+![Option 1 confirms the head unit is connected and shows the current Hackura and Wi-Fi status](images/linux/check-car-connected.png)
 
 ## Check compatibility
 
 Press **Enter**, then choose **2 · Compatibility**. The utility compares the device, Android version, screen size and factory apps with a tested profile. It saves the report under `installer/reports/`.
 
-![Option 2 shows a matching Acura gen1CBD_HS head unit and a 1920 by 720 display](linux_screenshots/Screenshot_20261220_103812.png)
+![Option 2 shows a matching Acura gen1CBD_HS head unit and a 1920 by 720 display](images/linux/head-unit-compatibility-match.png)
 
 - **This head unit matches a tested head unit** means the profile checks passed. Confirm your model year in the [vehicle matrix](https://github.com/jefflikesbagels/hackura-docs/wiki/Home#vehicle-compatibility).
 - **Differences or missing results** mean stop. Keep the report for troubleshooting. Check for personal details before sharing it.
@@ -112,7 +112,7 @@ Press **Enter**, then choose **2 · Compatibility**. The utility compares the de
 
 Press **Enter**, then choose **3 - Build from car**. The utility extracts the platform credentials from the native Android Auto app, then uses these credentials to build the new Hackura app.
 
-![Option 3 downloads the factory AA app, extracts its platform credentials, then builds the Hackura app](linux_screenshots/Screenshot_20261220_103859.png)
+![Option 3 downloads the factory AA app, extracts its platform credentials, then builds the Hackura app](images/linux/build-complete.png)
 
 ## Install or update an existing package
 
@@ -122,7 +122,7 @@ Use **4 · Install / Update** only after a match and with your own trusted packa
 2. Choose **4** and check the build label. The utility grants access to secure settings and enables an accessibility service for automatic startup. Enter **Y** only if you accept those changes.
 3. Wait for **Hackura T400 is installed** or the equivalent message for your build. **App installed and verified** appears before startup configuration finishes. If you see an error, run **Check car** again before retrying.
 
-![Option 4 shows the confirmation prompt, package verification, startup configuration and final installation message](linux_screenshots/Screenshot_20261220_103953.png)
+![Option 4 shows the confirmation prompt, package verification, startup configuration and final installation message](images/linux/installation-complete.png)
 
 Press **Enter** and choose **0**. Continue to [Post-install setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup) to restore the USB port, add Hackura to Home and set up your phone.
 
@@ -137,7 +137,7 @@ This is a separate procedure for removing Hackura. Skip it if you want to keep u
 3. If prompted, turn **Wireless Android Auto** off in Hackura settings. Confirm on the laptop only after the car displays **Off**.
 4. Wait for **Hackura is removed and the car settings it changed are back**. Press **Enter** and choose **0**.
 
-![Option 7 asks for confirmation, restores Wi-Fi settings and reports that Hackura was removed](linux_screenshots/Screenshot_20261220_104246.png)
+![Option 7 asks for confirmation, restores Wi-Fi settings and reports that Hackura was removed](images/linux/uninstall-and-restore-settings.png)
 
 [Restore the USB port](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#4-restore-phone-projection), re-enable your phone in **Settings → Connections → Android Auto** and restart the car. Check that factory projection works again.
 

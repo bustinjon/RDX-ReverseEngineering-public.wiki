@@ -10,25 +10,25 @@ Write down the original settings before changing them. If a menu differs from th
 
 Find the three buttons directly above the touchpad. From left to right, they’re **Back** (curved arrow), **Home** (house) and **Sideview** (rectangle).
 
-![Back, Home and Sideview buttons along the top edge of the touchpad](photos/touchpad-buttons.jpg)
+![Back, Home and Sideview buttons along the top edge of the touchpad](images/head-unit/tlx-touchpad-back-home-sideview.jpg)
 
 > **Photo: 2023 Acura TLX.** The touchpad and button layout may differ on an Acura RDX.
 
 **A. Open Dealer Diagnostics.** Hold **Back + Home + Sideview** together until this screen appears. Release the buttons and select the lower option, **Detail Information & Setting**.
 
-![Dealer Diagnostics with Detail Information & Setting below Self-Diagnosis Mode](car_screenshots/dealer-diag.png)
+![Dealer Diagnostics with Detail Information & Setting below Self-Diagnosis Mode](images/head-unit/dealer-diagnostics-menu.png)
 
 **B. Open Developer Diagnostics.** When you see the grid below, hold **Back + Home + Sideview** together again.
 
-![Detail Information & Setting grid before the second button hold](car_screenshots/detail-info.png)
+![Detail Information & Setting grid before the second button hold](images/head-unit/detail-information-and-settings.png)
 
 **C. Select USB Mode Switch** in the top-left corner.
 
-![Developer Diagnostics with USB Mode Switch in the upper left](car_screenshots/dev-diag.png)
+![Developer Diagnostics with USB Mode Switch in the upper left](images/head-unit/developer-diagnostics-usb-mode.png)
 
 **D. Record the current mode**, usually **CARPLAY**. Select **ADB**. The screen below shows the result. Return to Home.
 
-![USB Mode Switch set to ADB](car_screenshots/usb-mode.png)
+![USB Mode Switch set to ADB](images/head-unit/usb-mode-switch-adb.png)
 
 ## 2. Authorize the laptop
 
@@ -41,13 +41,13 @@ Open **Settings → System → About**. Scroll down to **Developer Options**.
 <details>
 <summary>Show the path from Home to Developer Options</summary>
 
-![Home screen with the Settings gear at lower right](car_screenshots/home.png)
+![Home screen with the Settings gear at lower right](images/head-unit/acura-home-screen.png)
 
-![Settings with System selected](car_screenshots/settings.png)
+![Settings with System selected](images/head-unit/settings-system-menu.png)
 
-![System menu with About selected](car_screenshots/system.png)
+![System menu with About selected](images/head-unit/system-about-menu.png)
 
-![About screen with Developer Options at the bottom](car_screenshots/dev-options.png)
+![About screen with Developer Options at the bottom](images/head-unit/about-developer-options.png)
 
 </details>
 
@@ -56,9 +56,9 @@ Open **Settings → System → About**. Scroll down to **Developer Options**.
 
 Return to **Developer Diagnostics** using steps A and B above. Find **Enable Developer Option** and check the current state. If you need to enable it, record the original state so you can restore it later.
 
-![Enable Developer Option in the left column of Developer Diagnostics](car_screenshots/dev-diag-enable.png)
+![Enable Developer Option in the left column of Developer Diagnostics](images/head-unit/enable-developer-option-menu.png)
 
-![Developer Option Mode showing Enabled](car_screenshots/dev-option.png)
+![Developer Option Mode showing Enabled](images/head-unit/developer-option-enabled.png)
 
 Return to **Settings → System → About** and look for **Developer Options** again.
 
@@ -66,15 +66,15 @@ Return to **Settings → System → About** and look for **Developer Options** a
 
 In **Developer Options**, select **USB debugging**. Note the current value. If it was off, select **On** for this session.
 
-![USB debugging highlighted in Developer Options](car_screenshots/usb-debugging.png)
+![USB debugging highlighted in Developer Options](images/head-unit/developer-options-usb-debugging.png)
 
-![USB debugging with On selected](car_screenshots/usb-debugging-on.png)
+![USB debugging with On selected](images/head-unit/usb-debugging-enabled.png)
 
 ### Connect the cable
 
 Use the USB port immediately **to the right of AUX**, marked with phone and USB symbols. The black braided cable in the photo shows where to plug in. The port to the left of AUX is for charging only.
 
-![Black cable plugged into the phone data port immediately to the right of AUX in the center console](photos/usb-data-port.jpg)
+![Black cable plugged into the phone data port immediately to the right of AUX in the center console](images/head-unit/tlx-console-usb-data-port.jpg)
 
 > **Photo: 2023 Acura TLX.** The USB port location and labeling may differ on an Acura RDX.
 

@@ -21,7 +21,7 @@ This guide follows **0.9-T400**. The version appears in the upper-right corner. 
 
 Select a row to toggle it or cycle through its choices. A **>** opens another menu. If a change isn’t apparent, reconnect the phone. The screenshots show one setup, and your values may differ.
 
-![Hackura settings with Wireless Android Auto on and ready, display and touchpad options, and three submenus](images/post-install/hackura-settings-main.png)
+![Hackura settings with Wireless Android Auto on and ready, display and touchpad options, and three submenus](images/settings/main-menu-wireless-ready.png)
 
 | Setting | What it does |
 | --- | --- |
@@ -43,7 +43,7 @@ Select a row to toggle it or cycle through its choices. A **>** opens another me
 <details>
 <summary>What does wireless off look like?</summary>
 
-![Wireless Android Auto set to off in the top-left row](images/settings/hackura-aa-off.png)
+![Wireless Android Auto set to off in the top-left row](images/settings/wireless-android-auto-off.png)
 
 The first row shows the global switch. The orange **No phone detected** message reports the current connection separately.
 
@@ -53,7 +53,7 @@ The first row shows the global switch. The orange **No phone detected** message 
 
 A **press** is a quick tap. A **hold** is a long press. The side-panel button is Sideview. Changes to Sideview presses and Talk take effect on the next phone connection.
 
-![Buttons page showing the six controls on the left and four media and Talk controls on the right](images/settings/hackura-buttons.png)
+![Buttons page showing the six controls on the left and four media and Talk controls on the right](images/settings/button-assignments.png)
 
 | Button setting | What happens when enabled |
 | --- | --- |
@@ -72,7 +72,7 @@ A **press** is a quick tap. A **hold** is a long press. The side-panel button is
 
 Open **Phone & devices** from the main screen. For a first connection, follow [Choose your main phone](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#choose-your-main-phone). Keep [factory Android Auto disabled](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#disable-factory-android-auto) for phones you want Hackura to handle.
 
-![Phone and devices showing the last plugged-in phone set to USB plus Wireless and the Clear main phone control](images/post-install/hackura-devices-connected.png)
+![Phone and devices showing the last plugged-in phone set to USB plus Wireless and the Clear main phone control](images/settings/main-phone-usb-and-wireless.png)
 
 **Each phone row is a button.** Selecting it advances one step through the modes below and then starts again. **Last plugged in** identifies the most recent USB connection.
 
@@ -95,7 +95,7 @@ Wireless also requires **Wireless Android Auto** on the main screen and an activ
 
 Open **Hackura settings → Developer**. This is Hackura’s own menu. Leave the car’s diagnostic menus closed. Note the current value before changing a setting and test one change at a time while parked.
 
-![Developer screen with startup and vehicle controls on the left, diagnostics in the middle and wireless settings on the right](images/settings/hackura-developer.png)
+![Developer screen with startup and vehicle controls on the left, diagnostics in the middle and wireless settings on the right](images/settings/developer-options.png)
 
 **Reading the status line.** **Auto-accept is ON** means the accessibility helper is enabled. **Connected** means the helper has observed button events. This status describes the helper, not the phone’s Bluetooth or Wi-Fi connection.
 

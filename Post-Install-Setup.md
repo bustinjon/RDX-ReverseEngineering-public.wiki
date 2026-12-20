@@ -12,24 +12,24 @@ Keep the car parked and your phone unplugged. Disconnect the laptop and [restore
 2. Find **Hackura**. If there’s already a house icon beside it, go back to Home and look for the shortcut.
 3. Otherwise, press and hold **Hackura** until **Add to Home Page** appears. Place the icon where you want it.
 
-![All Apps with Hackura highlighted and no house icon beside it](images/post-install/hackura-app-list.png)
+![All Apps with Hackura highlighted and no house icon beside it](images/post-install/all-apps-hackura-selected.png)
 
 <details>
 <summary>See the placement screen and confirmation</summary>
 
 Select a spot for Hackura on the Home page.
 
-![Hackura selected under Add to Home Page](images/post-install/hackura-add-home.png)
+![Hackura selected under Add to Home Page](images/post-install/add-hackura-to-home-page.png)
 
 Look for **App added to Home Page**. A house icon now appears beside Hackura in All Apps.
 
-![Home icon beside Hackura and the App added to Home Page message](images/post-install/hackura-home-added.png)
+![Home icon beside Hackura and the App added to Home Page message](images/post-install/home-page-shortcut-confirmation.png)
 
 </details>
 
 Press **Home** to confirm the Hackura tile is there. The factory Android Auto icon can still appear beside it.
 
-![Hackura in the upper-left corner of Home beside the Android Auto tile](images/post-install/hackura-home.png)
+![Hackura in the upper-left corner of Home beside the Android Auto tile](images/post-install/home-screen-hackura-tile.png)
 
 ## Disable factory Android Auto
 
@@ -42,19 +42,19 @@ There are two separate settings. **Acura’s setting** controls whether the fact
 <details>
 <summary>Find Android Auto in the car’s settings</summary>
 
-![Connections highlighted in the factory Settings menu](images/post-install/settings-connections.png)
+![Connections highlighted in the factory Settings menu](images/post-install/acura-settings-connections.png)
 
-![Android Auto highlighted under Connections](images/post-install/settings-aa.png)
+![Android Auto highlighted under Connections](images/post-install/connections-android-auto-menu.png)
 
-![Pixel 8 Pro with the factory Android Auto setting still showing Enable](images/post-install/settings-aa-devices.png)
+![Pixel 8 Pro with the factory Android Auto setting still showing Enable](images/post-install/factory-android-auto-phone-list.png)
 
 </details>
 
-![Disable selected under Start Android Auto when this device is connected](images/post-install/settings-aa-disable.png)
+![Disable selected under Start Android Auto when this device is connected](images/post-install/disable-factory-android-auto.png)
 
 **Check the result.** The row should now say **Disable**. Leave other phones unchanged.
 
-![Android Auto Devices showing Disable beside the Pixel 8 Pro](images/post-install/settings-aa-disabled.png)
+![Android Auto Devices showing Disable beside the Pixel 8 Pro](images/post-install/factory-android-auto-disabled.png)
 
 If your phone isn’t listed, connect it by USB once, then check the list again. If the car offers **Never** for automatic startup, choose it for that phone. Unplug the phone before restarting the car.
 
@@ -64,12 +64,12 @@ If your phone isn’t listed, connect it by USB once, then check the list again.
 2. Connect your unlocked phone with a USB data cable to the [phone projection port](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#connect-the-cable). Follow any first-use prompts on the phone. Open **Hackura** from Home if it doesn’t start automatically.
 3. With Hackura open, **hold Sideview**, the rightmost of the three buttons above the touchpad. Select **Phone & devices** in the right column.
 
-![Phone and devices highlighted in the right column of Hackura settings](images/post-install/hackura-devices.png)
+![Phone and devices highlighted in the right column of Hackura settings](images/post-install/select-phone-and-devices.png)
 
 4. Choose **Make main phone** for your phone. If it’s missing, reconnect the cable and select **Refresh list** if available.
 5. Read the mode beside the phone name. Select the phone row again only if you want to change modes. Each press cycles to another mode.
 
-![Phone and devices showing the main phone set to USB plus Wireless, with the device ID hidden](images/post-install/hackura-devices-connected.png)
+![Phone and devices showing the main phone set to USB plus Wireless, with the device ID hidden](images/settings/main-phone-usb-and-wireless.png)
 
 **Clear main phone (start over)** removes the current selection. Leave it alone if the correct phone is already shown.
 
@@ -93,16 +93,16 @@ After the first USB setup, **start with a fresh Bluetooth pairing**, even if the
 
 See the [illustrated unpairing and re-pairing steps](https://github.com/jefflikesbagels/hackura-docs/wiki/Bluetooth-Troubleshooting#1-remove-the-phone-from-the-car) if you need help finding these menus. Leave Hackura’s **Clear main phone** and **Reset all** controls alone.
 
-![Bluetooth device list with Connect New Device above the paired Pixel 8 Pro](images/post-install/connections-bluetooth-devices.png)
+![Bluetooth device list with Connect New Device above the paired Pixel 8 Pro](images/bluetooth/paired-phones-and-connect-new-device.png)
 
 <details>
 <summary>Check Bluetooth and the phone’s connection options</summary>
 
-![Bluetooth set to On under Connections](images/post-install/connections-bluetooth.png)
+![Bluetooth set to On under Connections](images/bluetooth/connections-bluetooth-enabled.png)
 
 Select the paired phone to review its functions. The example shows **Audio** and **Phone** selected. If you change either selection, choose **Apply Changes**.
 
-![Bluetooth options for the phone with Audio and Phone selected](images/post-install/connections-bluetooth-device-options.png)
+![Bluetooth options for the phone with Audio and Phone selected](images/bluetooth/phone-audio-and-call-options.png)
 
 </details>
 
@@ -112,7 +112,7 @@ Select the paired phone to review its functions. The example shows **Audio** and
 2. In **Hackura → Phone & devices**, select **USB + Wireless** or **Wireless only** for the main phone.
 3. Press **Back**. On the main Hackura settings screen, set **Wireless Android Auto** to **ON**. The example shows **ready**, which means it’s waiting for a connection.
 
-![Hackura settings showing Wireless Android Auto ON and ready in the top-left corner](images/post-install/hackura-settings-main.png)
+![Hackura settings showing Wireless Android Auto ON and ready in the top-left corner](images/settings/main-menu-wireless-ready.png)
 
 4. Leave the USB cable unplugged. Confirm that Android Auto starts wirelessly and audio plays. If it stays on **ready**, confirm the Bluetooth connection and toggle **Wireless Android Auto** off and back on.
 
