@@ -108,6 +108,12 @@ Press **Enter**, then choose **2 · Compatibility**. The utility compares the de
 
 **Only checking your car?** Press **Enter**, choose **0** and [restore phone projection](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#4-restore-phone-projection). You’re done.
 
+## Build the Hackura app
+
+Press **Enter**, then choose **3 - Build from car**. The utility extracts the platform credentials from the native Android Auto app, then uses these credentials to build the new Hackura app.
+
+![Option 3 downloads the factory AA app, extracts its platform credentials, then builds the Hackura app](linux_screenshots/Screenshot_20261220_103859.png)
+
 ## Install or update an existing package
 
 Use **4 · Install / Update** only after a match and with your own trusted package already in `installer/app/`. You need `hackura.apk`, `build.json` and the corresponding `known-builds.json`. If those files are missing, stop here. This guide covers an existing package.
