@@ -12,6 +12,8 @@ Find the three buttons directly above the touchpad. From left to right, they’r
 
 ![Back, Home and Sideview buttons along the top edge of the touchpad](photos/touchpad-buttons.jpg)
 
+> **Photo: 2023 Acura TLX.** The touchpad and button layout may differ on an Acura RDX.
+
 **A. Open Dealer Diagnostics.** Hold **Back + Home + Sideview** together until this screen appears. Release the buttons and select the lower option, **Detail Information & Setting**.
 
 ![Dealer Diagnostics with Detail Information & Setting below Self-Diagnosis Mode](car_screenshots/dealer-diag.png)
@@ -74,6 +76,8 @@ Use the USB port immediately **to the right of AUX**, marked with phone and USB 
 
 ![Black cable plugged into the phone data port immediately to the right of AUX in the center console](photos/usb-data-port.jpg)
 
+> **Photo: 2023 Acura TLX.** The USB port location and labeling may differ on an Acura RDX.
+
 Connect the laptop to that port and return to the Home screen. Run the following command.
 
 ```text
@@ -95,6 +99,8 @@ Continue only when there’s one entry with the status **device**. The first col
 | Several entries | Unplug other devices and close emulators before continuing. |
 
 If you stop here, [restore the USB mode](#4-restore-phone-projection) before leaving the car.
+
+**Using the T400 Linux kit?** Leave the laptop connected and [return to Check car](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#check-car). For a manual check, continue below.
 
 ## 3. Read the head unit details
 

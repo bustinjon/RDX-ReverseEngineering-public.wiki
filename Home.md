@@ -17,7 +17,7 @@ By the end, you’ll have confirmed whether your laptop can communicate with the
 
 \* Full-screen Android Auto is already available from Acura.
 
-The walkthrough follows the controls and menus of the **2019 and 2021 Acura RDX** models tested in the T400 and T400b notes. If your menus differ, stop and record what you see. A successful ADB connection alone does not confirm compatibility.
+The T400 and T400b notes describe tests on the **2019 and 2021 Acura RDX**. The touchpad and USB port photos show a **2023 Acura TLX** and may look different on an RDX. If your menus differ, stop and record what you see. A successful ADB connection alone does not confirm compatibility.
 
 ## Follow the guide
 
