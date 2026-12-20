@@ -109,6 +109,10 @@ Select the paired phone to review its functions. The example shows **Audio** and
 
 5. Disconnect the USB cable and check that Android Auto starts wirelessly. If it stays on **ready**, confirm the Bluetooth connection and toggle **Wireless Android Auto** off and back on.
 
+## Customize Hackura
+
+Open the [settings guide](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings) to change [button shortcuts](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#buttons), review [phone modes](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#phones) or look up a [Developer option](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#developer).
+
 ## If something doesn’t work
 
 | What you see | What to check |

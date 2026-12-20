@@ -11,6 +11,11 @@
 - [Choose your main phone](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#choose-your-main-phone)
 - [Go wireless](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#go-wireless)
 
+**[Hackura settings](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings)**
+
+- [Main screen](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#main-screen) · [Buttons](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#buttons)
+- [Phone & devices](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#phones) · [Developer](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#developer)
+
 **Quick links**
 
 - [Vehicle compatibility](https://github.com/jefflikesbagels/hackura-docs/wiki/Home#vehicle-compatibility)

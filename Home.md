@@ -29,6 +29,8 @@ The T400 and T400b notes describe tests on the **2019 and 2021 Acura RDX**. The 
 | 2 · [Set up your laptop](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup) | Set up ADB on [Linux](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup), including [NixOS](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#nixos). [Windows](https://github.com/jefflikesbagels/hackura-docs/wiki/Windows-Setup) instructions are coming soon. | The terminal prints the ADB version. |
 | 3 · [Connect to the head unit](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit) | Select USB mode, authorize the laptop and check the display. | You’ve recorded the results and confirmed phone projection works again. |
 
+**Already up and running?** Browse [Hackura settings](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings) for touchpad, button, phone and wireless options.
+
 ## Before you go to the car
 
 - Use a charged laptop and a **USB data cable** suitable for your laptop and the vehicle’s Android Auto / CarPlay port. A cable that only charges won’t work.
