@@ -59,6 +59,10 @@ The touchpad and USB port photos show a **2023 Acura TLX** and may look differen
 
 <!-- Photo 01 | Dashboard overview with display and controls in the same frame. -->
 
+## Credits
+
+This guide was written and illustrated by [@jefflikesbagels](https://github.com/jefflikesbagels). The Linux installer was built by [Yeremi Rosa (@yeskoldj)](https://github.com/yeskoldj).
+
 ## Contribute
 
 Use the [photo and screenshot checklist](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Photo-Checklist) to see which images the guide still needs.
