@@ -4,6 +4,18 @@ Hackura brings full-screen Android Auto to compatible Acura displays. This guide
 
 By the end, you’ll have confirmed whether your laptop can communicate with the head unit, recorded its software version and screen size, and restored the USB port for normal phone use.
 
+## Vehicle compatibility
+
+| Vehicle | Model years | Hackura support | Notes |
+| --- | --- | --- | --- |
+| Acura RDX | 2019–2021 | **Supported** | |
+| Acura RDX | 2022–2026 | **Not supported** | Acura already provides full-screen Android Auto. |
+| Acura TLX | 2021–2023 | **Supported** | |
+| Acura TLX | 2024–2025 | **Not supported** | Acura already provides full-screen Android Auto. |
+| Acura MDX | 2022–2024 | **Unknown** | Compatibility has yet to be confirmed. |
+
+The walkthrough follows the controls and menus of the **2019 and 2021 Acura RDX** models tested in the T400 and T400b notes. If your menus differ, stop and record what you see. A successful ADB connection alone does not confirm compatibility.
+
 ## Follow the guide
 
 | Step | What you’ll do | When you’re ready to move on |
@@ -20,10 +32,6 @@ By the end, you’ll have confirmed whether your laptop can communicate with the
 - Work while parked, with permission to service the vehicle. Allow time to return the USB port to its original setting before driving.
 
 <!-- Photo 01 | Dashboard overview with display and controls in the same frame. -->
-
-## Which vehicles does this cover?
-
-The T400 and T400b notes report tests on **2019 and 2021 Acura RDX** models. The steps follow those controls and menu layouts. If yours differ, stop and record what you see. A successful ADB connection confirms communication only. It cannot establish full Hackura compatibility.
 
 [Next → Set up your laptop](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup)
 
