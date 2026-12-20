@@ -1,8 +1,38 @@
 # Getting started with Hackura
 
-Hackura brings full-screen Android Auto to compatible Acura displays. This guide walks you through a first connection to the **head unit**, the computer behind the dashboard display.
+Hackura brings full-screen Android Auto to compatible Acura displays. Start with the [vehicle compatibility table](#vehicle-compatibility), then follow the guides in order.
 
-By the end, you’ll have confirmed whether your laptop can communicate with the head unit, recorded its software version and screen size, and restored the USB port for normal phone use.
+**Already installed?** Jump to [phone setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup), [Hackura settings](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings) or [troubleshooting](#troubleshooting).
+
+## Follow the guide
+
+### First connection
+
+| Step | What to do |
+| --- | --- |
+| **1. [Getting started](#before-you-go-to-the-car)** | Check your model year, gather your cables and locate the car’s controls. |
+| **2. [Laptop setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup)** | Choose [Linux](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup) or [NixOS](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#nixos). Prepare the tools on Wi-Fi and check Android Debug Bridge (ADB). The [Windows guide](https://github.com/jefflikesbagels/hackura-docs/wiki/Windows-Setup) is coming soon. |
+| **3. [Connect to the head unit](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit)** | Select [ADB mode](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#1-select-adb-mode), [authorize the laptop](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#2-authorize-the-laptop) and confirm that the car appears in the device list. |
+
+### Installation and phone setup
+
+| Guide | What to do |
+| --- | --- |
+| [Check the car on Linux](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#check-car) | With the laptop still connected, run **Check car** and [check compatibility](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#check-compatibility). If you’re only checking the car, [restore phone projection](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#4-restore-phone-projection) when you finish. |
+| [Install or update Hackura](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#install-or-update-an-existing-package) | Continue only with a matching head unit and your own existing Hackura package. Wait for the final installation message. |
+| [Post-install setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup) | [Add Hackura to Home](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#add-hackura-to-home), [disable factory Android Auto](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#disable-factory-android-auto) for your phone, then [connect by USB](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#choose-your-main-phone) before [going wireless](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#go-wireless). |
+| [Hackura settings](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings) | Adjust the display and touchpad, assign [buttons](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#buttons), choose [phone modes](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#phones) or look up [Developer options](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#developer). |
+
+### Troubleshooting
+
+| What’s happening? | Where to start |
+| --- | --- |
+| The laptop can’t see the car | [Check the USB port, debugging prompt and ADB status](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#connect-the-cable). |
+| The factory app opens or Hackura won’t start automatically | [Check the factory setting and main phone](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#if-something-doesnt-work). |
+| USB works but wireless stays on **ready** | [Troubleshoot Bluetooth and re-pair your phone](https://github.com/jefflikesbagels/hackura-docs/wiki/Bluetooth-Troubleshooting). |
+| Wireless connects but audio breaks up | [Review wireless and audio settings](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#wireless-and-audio). |
+
+To remove Hackura and return to factory projection, follow the [Linux uninstall guide](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#uninstall).
 
 ## Vehicle compatibility
 
@@ -19,18 +49,6 @@ By the end, you’ll have confirmed whether your laptop can communicate with the
 
 The T400 and T400b notes describe tests on the **2019 and 2021 Acura RDX**. The touchpad and USB port photos show a **2023 Acura TLX** and may look different on an RDX. If your menus differ, stop and record what you see. A successful ADB connection alone does not confirm compatibility.
 
-## Follow the guide
-
-**Already installed Hackura?** [Add it to Home, disable factory Android Auto and set up your phone](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup).
-
-| Step | What you’ll do | When you’re ready to move on |
-| --- | --- | --- |
-| 1 · [Getting started](#before-you-go-to-the-car) | Gather your equipment and identify the controls. | You can locate the three buttons and the phone projection port. |
-| 2 · [Set up your laptop](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup) | Set up ADB on [Linux](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup), including [NixOS](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#nixos). [Windows](https://github.com/jefflikesbagels/hackura-docs/wiki/Windows-Setup) instructions are coming soon. | The terminal prints the ADB version. |
-| 3 · [Connect to the head unit](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit) | Select USB mode, authorize the laptop and check the display. | You’ve recorded the results and confirmed phone projection works again. |
-
-**Already up and running?** Browse [Hackura settings](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings) for touchpad, button, phone and wireless options.
-
 ## Before you go to the car
 
 - Use a charged laptop and a **USB data cable** suitable for your laptop and the vehicle’s Android Auto / CarPlay port. A cable that only charges won’t work.
@@ -42,6 +60,6 @@ The T400 and T400b notes describe tests on the **2019 and 2021 Acura RDX**. The 
 
 [Next → Set up your laptop](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup)
 
----
+## Contribute
 
-Contributing photos or screenshots? See the [capture checklist](https://github.com/jefflikesbagels/hackura-docs/wiki/Photo-Checklist).
+Use the [photo and screenshot checklist](https://github.com/jefflikesbagels/hackura-docs/wiki/Photo-Checklist) to see which images the guide still needs.

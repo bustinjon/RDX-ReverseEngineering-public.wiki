@@ -1,8 +1,20 @@
-**Hackura guide**
+**[Hackura home](https://github.com/jefflikesbagels/hackura-docs/wiki/Home)**
 
-1. [Getting started](https://github.com/jefflikesbagels/hackura-docs/wiki/Home)
+**First connection**
+
+1. [Vehicle compatibility](https://github.com/jefflikesbagels/hackura-docs/wiki/Home#vehicle-compatibility) · [Checklist](https://github.com/jefflikesbagels/hackura-docs/wiki/Home#before-you-go-to-the-car)
 2. [Laptop setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup)
+   - [Linux](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup) · [NixOS](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#nixos)
+   - [Windows](https://github.com/jefflikesbagels/hackura-docs/wiki/Windows-Setup) · Coming soon
 3. [Head unit](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit)
+   - [USB mode](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#1-select-adb-mode) · [Debugging](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#check-usb-debugging)
+
+**Installation on Linux**
+
+- [Run hackura.sh](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#run-the-linux-utility)
+- [Check car](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#check-car) · [Compatibility](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#check-compatibility)
+- [Install or update](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#install-or-update-an-existing-package)
+- [Restore phone projection](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#4-restore-phone-projection)
 
 **[Post-install setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup)**
 
@@ -16,17 +28,14 @@
 - [Main screen](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#main-screen) · [Buttons](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#buttons)
 - [Phone & devices](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#phones) · [Developer](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#developer)
 
-**Troubleshooting**
+**[Troubleshooting](https://github.com/jefflikesbagels/hackura-docs/wiki/Home#troubleshooting)**
 
-- [Wireless Android Auto won’t connect](https://github.com/jefflikesbagels/hackura-docs/wiki/Bluetooth-Troubleshooting)
+- [USB connection](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#connect-the-cable)
+- [Phone startup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#if-something-doesnt-work)
+- [Bluetooth re-pairing](https://github.com/jefflikesbagels/hackura-docs/wiki/Bluetooth-Troubleshooting)
+- [Wireless audio](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#wireless-and-audio)
+- [Uninstall Hackura](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#uninstall)
 
-**Quick links**
+**Contribute**
 
-- [Vehicle compatibility](https://github.com/jefflikesbagels/hackura-docs/wiki/Home#vehicle-compatibility)
-- [Windows](https://github.com/jefflikesbagels/hackura-docs/wiki/Windows-Setup) · [Linux](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup) · [NixOS](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#nixos)
-- [Run hackura.sh](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#run-the-linux-utility)
-- [USB mode](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#1-select-adb-mode)
-- [Check USB debugging](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#check-usb-debugging)
-- [Restore phone projection](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#4-restore-phone-projection)
-
-[Photo checklist](https://github.com/jefflikesbagels/hackura-docs/wiki/Photo-Checklist)
+- [Photo checklist](https://github.com/jefflikesbagels/hackura-docs/wiki/Photo-Checklist)
