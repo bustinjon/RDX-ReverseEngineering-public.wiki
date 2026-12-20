@@ -1,0 +1,124 @@
+# Connect to the head unit
+
+[Getting started](https://github.com/jefflikesbagels/hackura-docs/wiki/Home) › [Laptop setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup) › **3 of 3**
+
+Park the vehicle and keep the infotainment system powered. Leave both the phone and laptop unplugged. Use the terminal you prepared during [laptop setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup#check-your-setup).
+
+## 1. Select ADB mode
+
+Write down the original settings before changing them. If a menu differs from the screenshots, stop and leave the other diagnostic settings alone.
+
+<!-- Photo 04 | Close-up of Back, Home and Sideview. -->
+
+**A. Open Dealer Diagnostics.** Hold **Back + Home + Sideview** together until this screen appears. Release the buttons and select the lower option, **Detail Information & Setting**.
+
+![Dealer Diagnostics with Detail Information & Setting below Self-Diagnosis Mode](car_screenshots/dealer-diag.png)
+
+**B. Open Developer Diagnostics.** When you see the grid below, hold **Back + Home + Sideview** together again.
+
+![Detail Information & Setting grid before the second button hold](car_screenshots/detail-info.png)
+
+**C. Select USB Mode Switch** in the top-left corner.
+
+![Developer Diagnostics with USB Mode Switch in the upper left](car_screenshots/dev-diag.png)
+
+**D. Record the current mode**, usually **CARPLAY**. Select **ADB**. The screen below shows the result. Return to Home.
+
+![USB Mode Switch set to ADB](car_screenshots/usb-mode.png)
+
+## 2. Authorize the laptop
+
+### Check USB debugging
+
+USB Mode Switch controls the port. USB debugging is a separate setting. If debugging is already on, go to [Connect the cable](#connect-the-cable).
+
+Open **Settings → System → About**. Scroll down to **Developer Options**.
+
+<details>
+<summary>Show the path from Home to Developer Options</summary>
+
+![Home screen with the Settings gear at lower right](car_screenshots/home.png)
+
+![Settings with System selected](car_screenshots/settings.png)
+
+![System menu with About selected](car_screenshots/system.png)
+
+![About screen with Developer Options at the bottom](car_screenshots/dev-options.png)
+
+</details>
+
+<details>
+<summary>Developer Options is missing</summary>
+
+Return to **Developer Diagnostics** using steps A and B above. Find **Enable Developer Option** and check the current state. If you need to enable it, record the original state so you can restore it later.
+
+![Enable Developer Option in the left column of Developer Diagnostics](car_screenshots/dev-diag-enable.png)
+
+![Developer Option Mode showing Enabled](car_screenshots/dev-option.png)
+
+Return to **Settings → System → About** and look for **Developer Options** again.
+
+</details>
+
+In **Developer Options**, select **USB debugging**. Note the current value. If it was off, select **On** for this session.
+
+![USB debugging highlighted in Developer Options](car_screenshots/usb-debugging.png)
+
+![USB debugging with On selected](car_screenshots/usb-debugging-on.png)
+
+### Connect the cable
+
+<!-- Photo 07 | Projection port and nearby console landmarks. -->
+
+Connect the laptop to the vehicle’s **Android Auto / CarPlay data port** and return to the Home screen. Run the following command.
+
+```text
+adb devices
+```
+
+If **Allow USB debugging?** appears on the head unit, approve only the laptop you just connected. For a one-time check, leave **Always allow** unchecked. Run `adb devices` again.
+
+<!-- Photo 08 | Debugging prompt with the fingerprint hidden. -->
+
+Continue only when there’s one entry with the status **device**. The first column identifies the device. Keep it private.
+
+| Result | What to do |
+| --- | --- |
+| List is empty | Recheck ADB mode, the projection port and the cable. Try a known data cable. |
+| `unauthorized` | Return to Home and look for the approval prompt. Reconnect the cable if needed. |
+| `offline` | Wait for the display to finish starting up, reconnect and repeat the check. |
+| `no permissions` | Check your Linux host’s USB permissions. See [NixOS setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup#nixos) if applicable. |
+| Several entries | Unplug other devices and close emulators before continuing. |
+
+If you stop here, [restore the USB mode](#4-restore-phone-projection) before leaving the car.
+
+## 3. Read the head unit details
+
+These commands read three values. Run them one at a time and record each result.
+
+```text
+adb shell getprop ro.product.device
+adb shell getprop ro.build.version.release
+adb shell wm size
+```
+
+| Command ending | What it tells you | Example from the RDX profile |
+| --- | --- | --- |
+| `ro.product.device` | Device code | `gen1CBD_HS` |
+| `ro.build.version.release` | Android version | `5.1.1` |
+| `wm size` | Physical display resolution | `Physical size: 1920x720` |
+
+Record any differences as shown. If the screen command prints two sizes, use the **Physical size** line. These examples describe the reference vehicle. They don’t establish compatibility with another car.
+
+<!-- Screenshot 09 | Three commands and their results, with identifying information cropped. -->
+
+## 4. Restore phone projection
+
+1. Disconnect the laptop. If you turned USB debugging on, return to **Settings → System → About → Developer Options → USB debugging** and restore **Off**.
+2. Hold **Back + Home + Sideview**, select the bottom option, then hold the three buttons again.
+3. Open **USB Mode Switch** and restore the original port setting. If you changed **Enable Developer Option**, restore its original state as well.
+4. Return to Home. Reconnect your phone to the projection port and confirm it works as it did before.
+
+**CARPLAY controls both Android Auto and Apple CarPlay** on the documented RDX units. If Android Auto worked before and now the phone only charges, check that you restored **CARPLAY**. There is no separate Android Auto option in this menu.
+
+[← Laptop setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Laptop-Setup) · [Back to getting started](https://github.com/jefflikesbagels/hackura-docs/wiki/Home)
