@@ -83,26 +83,6 @@ If you select **1 · Check car** before setup, you may see the prompt below. On 
 
 ![Check car detects missing prerequisites and asks whether to download them](linux_screenshots/Screenshot_20261220_103534.png)
 
-Choose **0** to return to the terminal. If the kit downloaded its own copy of ADB, run this from the kit folder to make it available in the current terminal.
-
-```bash
-export PATH="$PWD/prereqs/android-sdk/platform-tools:$PATH"
-```
-
-## Check your setup
-
-Run both commands in the same window, with the laptop disconnected from the car.
-
-```bash
-adb version
-adb devices
-```
-
-The first command should print **Android Debug Bridge version**. The second should print **List of devices attached**. An empty list is expected at this point. A first-run message about starting the ADB daemon is normal.
-
-- **Command not found or not recognized** — Return to the terminal where you set up ADB. On NixOS, make sure the Nix shell is still open.
-- **Another device is listed** — Unplug other Android devices and close running emulators. Run `adb devices` again so you can recognize the new entry at the car.
-
 ### Connect the laptop
 
 Take the laptop to the parked car and unplug your phone. Follow [Select ADB mode](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#1-select-adb-mode) and [Authorize the laptop](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#2-authorize-the-laptop). When `adb devices` shows one entry marked `device`, leave the cable connected and return here.
@@ -111,7 +91,7 @@ Take the laptop to the parked car and unplug your phone. Follow [Select ADB mode
 
 ## Check car
 
-From the kit folder, run `./hackura.sh` again. Choose **1 · Check car**.
+Choose **1 · Check car**.
 
 Look for **Car connected**. The utility can display **Honda head unit** even when connected to an Acura. **Hackura is not installed** is expected on a first connection. If the car isn’t detected, [confirm the head unit responds to ADB and try alternate USB connections](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#troubleshoot-the-laptop-connection) before continuing.
 
