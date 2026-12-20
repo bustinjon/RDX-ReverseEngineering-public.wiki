@@ -6,6 +6,8 @@ Use this guide if Hackura works over USB but stays on **ready** when you unplug 
 
 Park the car and unplug your phone. If you’ve never connected it by USB, complete [first-time phone setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#choose-your-main-phone) first.
 
+**Just installed Hackura?** After your first USB connection, [start with a fresh pairing](#1-remove-the-phone-from-the-car). Users report the best results when they remove both saved entries, power the phone and car off and back on, then pair again. If wireless previously worked, try the quick checks below first.
+
 ## Before you delete a pairing
 
 1. On the phone, turn on Bluetooth and Wi-Fi. Google also recommends keeping location services on during [wireless Android Auto setup](https://support.google.com/androidauto/answer/6348029?hl=en).
@@ -39,11 +41,15 @@ Check the phone name in the confirmation message. Select **Delete** if it matche
 
 1. On Android, open **Settings → Connected devices**. If needed, open **Bluetooth** or **Saved devices**.
 2. Find the car’s Bluetooth name and tap the settings icon beside it.
-3. Tap **Forget** and confirm **Forget device**. If the car is already absent, continue to pairing.
+3. Tap **Forget** and confirm **Forget device**. If the car is already absent, continue to the power cycle.
 
 Some phones call this **Unpair**. For other menu layouts, see [Google’s Bluetooth troubleshooting guide](https://support.google.com/android/answer/9769184?hl=en).
 
-## 3. Pair again
+## 3. Power cycle the phone and car
+
+Keep the USB cable unplugged. Power the phone off and turn the car fully off. Wait for the head unit to shut down. Turn the car and phone back on, then wait until the Home screen appears and the phone finishes starting. Turn Bluetooth and Wi-Fi back on if needed.
+
+## 4. Pair again
 
 1. **On the car**, return to **Settings → Connections → Bluetooth** and select **+ Connect New Device** at the top of the list.
 2. **On the phone**, open **Connected devices → Pair new device** and select the car’s Bluetooth name. If the car instead displays a list of phones, select yours there.
@@ -52,7 +58,7 @@ Some phones call this **Unpair**. For other menu layouts, see [Google’s Blueto
 
 **Checkpoint:** A saved entry alone doesn’t confirm an active connection. If Bluetooth still won’t connect, restart the phone and the car’s infotainment system before trying again. Leave Hackura’s wireless settings alone until Bluetooth connects.
 
-## 4. Test wireless projection
+## 5. Test wireless projection
 
 - In the car’s **Settings → Connections → Android Auto**, check that the phone still shows [Disable](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#disable-factory-android-auto). Keep Bluetooth on.
 - In Hackura, confirm the [phone’s connection mode](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#phones) still allows wireless use. Set **Wireless Android Auto** to **ON**.

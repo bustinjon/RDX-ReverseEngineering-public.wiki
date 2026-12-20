@@ -88,6 +88,16 @@ If **Allow USB debugging?** appears on the head unit, approve only the laptop yo
 
 <!-- Photo 08 | Debugging prompt with the fingerprint hidden. -->
 
+### Troubleshoot the laptop connection
+
+**Known issue, still unresolved.** Multiple users have reported trouble connecting a laptop to the head unit over USB. Some have succeeded with a USB hub. There’s no confirmed cause or universal fix.
+
+First, check the connection directly from the terminal you use for Hackura. Unplug your phone, close any Android emulators and confirm the car is in [ADB mode](#1-select-adb-mode) with [USB debugging on](#check-usb-debugging).
+
+```bash
+adb devices
+```
+
 Continue only when there’s one entry with the status **device**. The first column identifies the device. Keep it private.
 
 | Result | What to do |
@@ -97,6 +107,23 @@ Continue only when there’s one entry with the status **device**. The first col
 | `offline` | Wait for the display to finish starting up, reconnect and repeat the check. |
 | `no permissions` | Check your Linux host’s USB permissions. See [NixOS setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#nixos) if applicable. |
 | Several entries | Unplug other devices and close emulators before continuing. |
+
+**Confirm that the head unit responds.** With just the car connected, run these read-only commands one at a time.
+
+```bash
+adb get-state
+adb shell getprop ro.product.device
+```
+
+The first should print `device`. The second should return the head unit’s device code, such as `gen1CBD_HS` on the reference RDX. Your code may differ. If both commands work, try **Check car** again from the same terminal. If only Hackura fails, record the exact error and the output of `adb version` before changing hardware.
+
+**If the car doesn’t appear, drops out or fails to answer**, try different combinations of laptops, data cables and USB ports. Change one thing at a time so you can tell what helped.
+
+1. Keep the car’s projection port the same. Try a different USB port on the laptop, then a second cable known to transfer data.
+2. Try a **USB hub** between the laptop and the car. Plug the hub into the laptop and connect the car’s data cable to the hub. If you started with a hub, also try a direct connection.
+3. Try another laptop with ADB set up. Test both cables with and without the hub. Watch for a new **Allow USB debugging?** prompt when changing laptops.
+
+After each change, repeat `adb devices`. Once the head unit appears as `device`, repeat the two read-only checks above. Keep a note of which combination worked. Remove device serials from any output you share.
 
 If you stop here, [restore the USB mode](#4-restore-phone-projection) before leaving the car.
 

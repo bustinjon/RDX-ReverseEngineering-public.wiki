@@ -84,10 +84,14 @@ For a wired check, select **USB only** or **USB + Wireless**, press **Back**, th
 
 ## Go wireless
 
-Complete the first USB connection before trying wireless. The car uses Bluetooth to start the wireless connection, so the phone must be **paired and connected**.
+After the first USB setup, **start with a fresh Bluetooth pairing**, even if the phone was already paired before you installed Hackura. Hackura users report the best results with the sequence below. Keep the car parked and unplug the USB cable.
 
-1. In the car’s **Settings → Connections → Bluetooth**, check that Bluetooth is on. If your phone isn’t paired, choose **Connect New Device** and follow the prompts on both screens.
-2. Confirm your phone is connected. If it’s already connected, keep the current pairing.
+1. **Remove the phone from the car.** In **Settings → Connections → Bluetooth**, select your phone, then **Options → Delete Device → Delete**. Confirm the phone name before deleting.
+2. **Forget the car on the phone.** Under **Settings → Connected devices**, open the car’s Bluetooth settings and choose **Forget** or **Unpair**. If either side has no saved entry, skip just that deletion.
+3. **Power both off and back on.** Shut down the phone and turn the car fully off. Wait for the head unit to shut down. Turn the car and phone back on and wait for both to finish starting before pairing.
+4. **Pair again.** Turn on Bluetooth and Wi-Fi on the phone. In the car, choose **Settings → Connections → Bluetooth → + Connect New Device**. On the phone, choose **Pair new device** and select the car. Confirm the matching codes on both screens and wait for **Connected**.
+
+See the [illustrated unpairing and re-pairing steps](https://github.com/jefflikesbagels/hackura-docs/wiki/Bluetooth-Troubleshooting#1-remove-the-phone-from-the-car) if you need help finding these menus. Leave Hackura’s **Clear main phone** and **Reset all** controls alone.
 
 ![Bluetooth device list with Connect New Device above the paired Pixel 8 Pro](images/post-install/connections-bluetooth-devices.png)
 
@@ -102,12 +106,15 @@ Select the paired phone to review its functions. The example shows **Audio** and
 
 </details>
 
-3. In **Hackura → Phone & devices**, select **USB + Wireless** or **Wireless only** for the main phone.
-4. Press **Back**. On the main Hackura settings screen, set **Wireless Android Auto** to **ON**. The example shows **ready**, which means it’s waiting for a connection.
+### Test the new pairing
+
+1. Confirm that [factory Android Auto](#disable-factory-android-auto) still shows **Disable** for this phone. Keep Bluetooth on.
+2. In **Hackura → Phone & devices**, select **USB + Wireless** or **Wireless only** for the main phone.
+3. Press **Back**. On the main Hackura settings screen, set **Wireless Android Auto** to **ON**. The example shows **ready**, which means it’s waiting for a connection.
 
 ![Hackura settings showing Wireless Android Auto ON and ready in the top-left corner](images/post-install/hackura-settings-main.png)
 
-5. Disconnect the USB cable and check that Android Auto starts wirelessly. If it stays on **ready**, confirm the Bluetooth connection and toggle **Wireless Android Auto** off and back on.
+4. Leave the USB cable unplugged. Confirm that Android Auto starts wirelessly and audio plays. If it stays on **ready**, confirm the Bluetooth connection and toggle **Wireless Android Auto** off and back on.
 
 ## Customize Hackura
 

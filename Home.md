@@ -27,7 +27,7 @@ Hackura brings full-screen Android Auto to compatible Acura displays. Start with
 
 | What’s happening? | Where to start |
 | --- | --- |
-| The laptop can’t see the car | [Check the USB port, debugging prompt and ADB status](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#connect-the-cable). |
+| The laptop can’t see the car | [Test ADB and try another cable, laptop or USB hub](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#troubleshoot-the-laptop-connection). Multiple users have reported this issue. It remains unresolved. |
 | The factory app opens or Hackura won’t start automatically | [Check the factory setting and main phone](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#if-something-doesnt-work). |
 | USB works but wireless stays on **ready** | [Troubleshoot Bluetooth and re-pair your phone](https://github.com/jefflikesbagels/hackura-docs/wiki/Bluetooth-Troubleshooting). |
 | Wireless connects but audio breaks up | [Review wireless and audio settings](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#wireless-and-audio). |

@@ -126,7 +126,7 @@ Take the laptop to the parked car and unplug your phone. Follow [Select ADB mode
 
 From the kit folder, run `./hackura.sh` again. Choose **1 · Check car**.
 
-Look for **Car connected**. The utility can display **Honda head unit** even when connected to an Acura. **Hackura is not installed** is expected on a first connection. If the car isn’t detected, [check the USB connection](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#connect-the-cable) before continuing.
+Look for **Car connected**. The utility can display **Honda head unit** even when connected to an Acura. **Hackura is not installed** is expected on a first connection. If the car isn’t detected, [confirm the head unit responds to ADB and try alternate USB connections](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#troubleshoot-the-laptop-connection) before continuing.
 
 ![Option 1 confirms the head unit is connected and shows the current Hackura and Wi-Fi status](linux_screenshots/Screenshot_20261220_103737.png)
 

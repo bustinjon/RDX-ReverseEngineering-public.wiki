@@ -30,7 +30,7 @@
 
 **[Troubleshooting](https://github.com/jefflikesbagels/hackura-docs/wiki/Home#troubleshooting)**
 
-- [USB connection](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#connect-the-cable)
+- [Laptop USB and ADB](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#troubleshoot-the-laptop-connection)
 - [Phone startup](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#if-something-doesnt-work)
 - [Bluetooth re-pairing](https://github.com/jefflikesbagels/hackura-docs/wiki/Bluetooth-Troubleshooting)
 - [Wireless audio](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#wireless-and-audio)
