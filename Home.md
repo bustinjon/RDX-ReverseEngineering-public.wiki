@@ -6,13 +6,16 @@ By the end, you’ll have confirmed whether your laptop can communicate with the
 
 ## Vehicle compatibility
 
-| Vehicle | Model years | Hackura support | Notes |
-| --- | --- | --- | --- |
-| Acura RDX | 2019–2021 | **Supported** | |
-| Acura RDX | 2022–2026 | **Not supported** | Acura already provides full-screen Android Auto. |
-| Acura TLX | 2021–2023 | **Supported** | |
-| Acura TLX | 2024–2025 | **Not supported** | Acura already provides full-screen Android Auto. |
-| Acura MDX | 2022–2024 | **Unknown** | Compatibility has yet to be confirmed. |
+| Vehicle | Model years | Hackura support |
+| --- | --- | --- |
+| Acura RDX | 2019–2021 | **Supported** |
+| Acura RDX | 2022–2026 | **Not Supported**\* |
+| Acura TLX | 2021–2023 | **Supported** |
+| Acura TLX | 2024–2025 | **Not Supported**\* |
+| Acura MDX | 2022–2024 | **Unknown** |
+| Acura MDX | 2025–2026 | **Not Supported**\* |
+
+\* Full-screen Android Auto is already available from Acura.
 
 The walkthrough follows the controls and menus of the **2019 and 2021 Acura RDX** models tested in the T400 and T400b notes. If your menus differ, stop and record what you see. A successful ADB connection alone does not confirm compatibility.
 
