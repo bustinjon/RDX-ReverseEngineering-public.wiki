@@ -5,7 +5,7 @@
 1. [Vehicle compatibility](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Home#vehicle-compatibility) · [Checklist](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Home#before-you-go-to-the-car)
 2. [Laptop setup](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Laptop-Setup)
    - [Linux](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup) · [NixOS](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#nixos)
-   - [Windows](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Windows-Setup) · Coming soon
+   - [Windows](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Windows-Setup)
 3. [Head unit](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Head-Unit)
    - [USB mode](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Head-Unit#1-select-adb-mode) · [Debugging](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Head-Unit#check-usb-debugging)
 

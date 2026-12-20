@@ -5,7 +5,7 @@
 Choose your operating system before connecting the laptop to the car.
 
 - [Linux](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup) · [Jump to NixOS](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#nixos)
-- [Windows](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Windows-Setup) · Instructions coming soon
+- [Windows](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Windows-Setup)
 
 ---
 

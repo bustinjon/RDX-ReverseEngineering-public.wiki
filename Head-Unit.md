@@ -129,7 +129,7 @@ If you stop here, [restore the USB mode](#4-restore-phone-projection) before lea
 
 **Using the T400 Linux kit?** Leave the laptop connected and [return to the Linux installation options](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#installation-options). To read the head unit details with ADB only, continue below.
 
-[Next · Linux installation options →](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#installation-options)
+[Next · Install on Windows →](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Windows-Setup#build-and-install) &nbsp; · &nbsp; [Next · Linux installation options →](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#installation-options)
 
 ## 3. Read the head unit details
 
@@ -167,4 +167,4 @@ If you already restored phone projection, [reconnect in ADB mode](#1-select-adb-
 
 ---
 
-[← Previous · Linux](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#connect-the-laptop) &nbsp; · &nbsp; [← Previous · Windows](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Windows-Setup) &nbsp; · &nbsp; [Next · Linux installation options →](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#installation-options)
+[← Previous · Linux](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#connect-the-laptop) &nbsp; · &nbsp; [← Previous · Windows](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Windows-Setup) &nbsp; · &nbsp; [Next · Install on Windows →](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Windows-Setup#build-and-install) &nbsp; · &nbsp; [Next · Linux installation options →](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#installation-options)

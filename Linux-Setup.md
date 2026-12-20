@@ -1,6 +1,6 @@
 # Linux setup
 
-> **Linux kit coming soon.** The T400 Linux kit shown in this guide is not on the [Releases page](https://github.com/bustinjon/RDX-ReverseEngineering-public/releases/latest) yet. Only the Windows kit is available to download today.
+> **Get the Linux kit.** Download **HackuraTesterKit-T400c-Linux.zip** from the [Releases page](https://github.com/bustinjon/RDX-ReverseEngineering-public/releases/latest). If it isn’t listed, add Linux support to the standard kit with the [Linux installer guide](https://github.com/bustinjon/RDX-ReverseEngineering-public/blob/main/linux/README-LINUX.md). The Linux installer was contributed by [yeskoldj](https://github.com/yeskoldj).
 
 [Getting started](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Home) › [Laptop setup](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Laptop-Setup) › **Linux**
 

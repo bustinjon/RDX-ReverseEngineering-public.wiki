@@ -11,13 +11,14 @@ Hackura brings full-screen Android Auto to compatible Acura displays. Start with
 | Step | What to do |
 | --- | --- |
 | **1. [Getting started](#before-you-go-to-the-car)** | Check your model year, gather your cables and locate the car’s controls. |
-| **2. [Laptop setup](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Laptop-Setup)** | Choose [Linux](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup) or [NixOS](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#nixos). Prepare the tools on Wi-Fi and check Android Debug Bridge (ADB). The [Windows guide](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Windows-Setup) is coming soon. |
+| **2. [Laptop setup](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Laptop-Setup)** | Choose [Windows](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Windows-Setup), [Linux](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup) or [NixOS](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#nixos). Download the tools on Wi-Fi before you go to the car. |
 | **3. [Connect to the head unit](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Head-Unit)** | Select [ADB mode](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Head-Unit#1-select-adb-mode), [authorize the laptop](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Head-Unit#2-authorize-the-laptop) and confirm that the car appears in the device list. |
 
 ### Installation and phone setup
 
 | Guide | What to do |
 | --- | --- |
+| [Build and install on Windows](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Windows-Setup#build-and-install) | Check compatibility, build Hackura from your car and install it, all in one window. |
 | [Check the car on Linux](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#check-car) | If you’re only checking the car, [check compatibility](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#check-compatibility) and [restore phone projection](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Head-Unit#4-restore-phone-projection) when you finish. |
 | [Linux installation options](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#installation-options) | Choose either the manual steps (1–4) or [Auto full flow (option 5)](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#auto-full-flow-option-5). For a [manual install or update](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#install-or-update-an-existing-package), use your own trusted package. |
 | [Post-install setup](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup) | [Add Hackura to Home](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup#add-hackura-to-home), [disable factory Android Auto](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup#disable-factory-android-auto) for your phone and [turn off USB debugging](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup#turn-off-usb-debugging). Then [connect by USB](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup#choose-your-main-phone) before [going wireless](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup#go-wireless). |
@@ -32,7 +33,7 @@ Hackura brings full-screen Android Auto to compatible Acura displays. Start with
 | USB works but wireless stays on **ready** | [Troubleshoot Bluetooth and re-pair your phone](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Bluetooth-Troubleshooting). |
 | Wireless connects but audio breaks up | [Review wireless and audio settings](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Hackura-Settings#wireless-and-audio). |
 
-To remove Hackura and return to factory projection, follow the [Linux uninstall guide](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#uninstall).
+To remove Hackura and return to factory projection, follow the [Windows](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Windows-Setup#uninstall) or [Linux](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#uninstall) uninstall guide.
 
 ## Vehicle compatibility
 

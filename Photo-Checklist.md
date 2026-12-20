@@ -2,7 +2,7 @@
 
 [Back to getting started](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Home)
 
-**Four images are still needed.** Capture [one at your laptop](#at-your-laptop) and [three in the parked car](#in-the-parked-car). There are also [five optional screenshots](#optional-additions) and [one Windows screenshot on hold](#on-hold).
+**Four images are still needed.** Capture [one at your laptop](#at-your-laptop) and [three in the parked car](#in-the-parked-car). There are also [five optional screenshots](#optional-additions) and [one Windows screenshot](#windows).
 
 The wiki already uses all 42 screenshots and both photos supplied so far, including the two [Auto full flow](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Linux-Setup#auto-full-flow-option-5) screens and the final [USB debugging Off](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Post-Install-Setup#turn-off-usb-debugging) screen.
 
@@ -58,13 +58,13 @@ These five screenshots would help readers check their progress. Capture them if 
 | [Bluetooth troubleshooting](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Bluetooth-Troubleshooting#2-forget-the-car-on-your-phone) | Capture **Forget device** or **Unpair** on the Android phone. The guide already shows the car’s deletion prompt. | `images/bluetooth/forget-car-on-android.png` |
 | [Hackura settings](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Hackura-Settings#main-screen) | Show the **Wireless Android Auto** status during an active wireless session. The guide already shows **ready** and **off**. | `images/settings/wireless-android-auto-connected.png` |
 
-## On hold
+## Windows
 
 **02 · [Windows setup](https://github.com/bustinjon/RDX-ReverseEngineering-public/wiki/Windows-Setup)**
 
-Wait until the Windows instructions are ready. The planned screenshot shows the Platform-Tools folder with `adb.exe` and a PowerShell window with `adb version` and its output.
+Show the Hackura Installer window with the car connected. Hide the main phone serial if it’s filled in.
 
-Save as `images/windows/platform-tools-and-adb-version.png`.
+Save as `images/windows/hackura-installer-window.png`.
 
 ## Before publishing
 
