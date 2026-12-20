@@ -2,46 +2,76 @@
 
 [Back to getting started](https://github.com/jefflikesbagels/hackura-docs/wiki/Home)
 
-**Four images are ready to capture.** One more is on hold for the Windows guide. The IDs match the comments in the guide files. Gaps in the numbering are intentional.
+**Four images are still needed.** Capture [one at your laptop](#at-your-laptop) and [three in the parked car](#in-the-parked-car). There are also [five optional screenshots](#optional-additions) and [one Windows screenshot on hold](#on-hold).
 
-Save each finished image at the suggested path below, starting from the root of **`hackura-docs.wiki`**. For example, `images/head-unit/dashboard-overview.jpg` goes in the wiki’s `images/head-unit/` folder.
+The wiki already uses all 42 screenshots and both photos supplied so far, including the two [Auto full flow](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#auto-full-flow-option-5) screens and the final [USB debugging Off](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#turn-off-usb-debugging) screen.
+
+Save each finished image under `hackura-docs.wiki/` using the path shown. The numbers match comments in the guide files.
 
 ## Ready to capture
 
-| ID and guide | What to capture | Suggested path |
-| --- | --- | --- |
-| 01 · [Getting started](https://github.com/jefflikesbagels/hackura-docs/wiki/Home#before-you-go-to-the-car) | A wide photo showing the dashboard display and touchpad together. Include the vehicle’s model year and trim in the caption. | `images/head-unit/dashboard-overview.jpg` |
-| 03 · [NixOS](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#nixos) | A terminal showing the active Nix shell prompt, the `adb version` command and its output. Crop out the username and hostname. | `images/linux/nixos-adb-version.png` |
-| 08 · [USB authorization](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#connect-the-cable) | The car’s **Allow USB debugging?** prompt before approval. Keep the checkbox and buttons visible. Cover the entire key fingerprint. | `images/head-unit/allow-usb-debugging-prompt.png` |
-| 09 · [Head unit details](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#3-read-the-head-unit-details) | One terminal screenshot showing all three commands and their results together. Keep the device code, Android release and **Physical size** readable. | `images/head-unit/adb-device-details.png` |
+### At your laptop
 
-For **08**, the guide already shows the USB debugging **On** switch. The missing image is the separate prompt that asks whether to trust the laptop. If a direct capture isn’t possible, use a clear photo and change the extension to `.jpg`.
+**03 · [NixOS terminal](https://github.com/jefflikesbagels/hackura-docs/wiki/Linux-Setup#nixos)**
 
-## On hold
+In the Nix shell, run `adb version`. Capture the shell prompt, command and version output together. Crop out your username, hostname and personal paths. The car can stay disconnected.
 
-| ID and guide | What to capture | Suggested path |
-| --- | --- | --- |
-| 02 · [Windows](https://github.com/jefflikesbagels/hackura-docs/wiki/Windows-Setup) | Once the instructions are ready, show the Platform-Tools folder with `adb.exe` and a PowerShell window showing `adb version`. | `images/windows/platform-tools-and-adb-version.png` |
+Save as `images/linux/nixos-adb-version.png`.
+
+### In the parked car
+
+**01 · [Dashboard overview](https://github.com/jefflikesbagels/hackura-docs/wiki/Home#before-you-go-to-the-car)**
+
+Take one wide photo that shows the dashboard display and the touchpad with its three buttons in the same frame. Include the year, model and trim in the caption. The close-ups of the TLX touchpad and USB port are already in the guide.
+
+Save as `images/head-unit/dashboard-overview.jpg`.
+
+**08 · [Laptop authorization prompt](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#connect-the-cable)**
+
+If the head unit asks **Allow USB debugging?** when you connect the laptop, capture the prompt before approving. Keep the checkbox and buttons visible. **Cover the entire key fingerprint.** This prompt asks whether to trust the laptop. Both **On** and **Off** settings are already pictured.
+
+Save as `images/head-unit/allow-usb-debugging-prompt.png`. A clear photo with the same filename ending in `.jpg` also works.
+
+**09 · [Head unit details](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#3-read-the-head-unit-details)**
+
+Once the laptop is authorized, capture these three commands and their results together in one terminal screenshot.
+
+```text
+adb shell getprop ro.product.device
+adb shell getprop ro.build.version.release
+adb shell wm size
+```
+
+Keep the device code, Android release and **Physical size** readable. The existing compatibility screenshots show the utility’s summary. This image will show what the individual ADB commands return.
+
+Save as `images/head-unit/adb-device-details.png`.
 
 ## Optional additions
 
-These would help illustrate newer steps. They don’t have numbered placeholders.
+These five screenshots would help readers check their progress. Capture them if you encounter these screens during setup.
 
-| Guide | What would help | Suggested path |
+| Guide | What to capture | Suggested path |
 | --- | --- | --- |
-| [Laptop connection](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#troubleshoot-the-laptop-connection) | A successful `adb devices` and `adb get-state` check. Hide the serial number while leaving the `device` status visible. | `images/head-unit/adb-connection-check.png` |
-| [Restore phone projection](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#4-restore-phone-projection) | USB Mode Switch showing **CARPLAY** after switching back from ADB. | `images/head-unit/usb-mode-switch-carplay.png` |
-| [Choose your main phone](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#choose-your-main-phone) | The **Make main phone** choice before selecting a phone. The guide already shows the result. Hide the device ID. | `images/post-install/make-main-phone.png` |
-| [Bluetooth troubleshooting](https://github.com/jefflikesbagels/hackura-docs/wiki/Bluetooth-Troubleshooting#2-forget-the-car-on-your-phone) | The Android phone’s **Forget** or **Unpair** confirmation. The car-side deletion screens are already covered. | `images/bluetooth/forget-car-on-android.png` |
-| [Hackura settings](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#main-screen) | Wireless Android Auto showing an active session. The guide already shows **ready** and **off**. | `images/settings/wireless-android-auto-connected.png` |
+| [Laptop connection](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#troubleshoot-the-laptop-connection) | Show `adb devices` and `adb get-state` together. Hide the serial number and keep the `device` status visible. | `images/head-unit/adb-connection-check.png` |
+| [Restore phone projection](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit#4-restore-phone-projection) | Show **USB Mode Switch** set to **CARPLAY** after restoring the port. The guide already shows **ADB**. | `images/head-unit/usb-mode-switch-carplay.png` |
+| [Choose your main phone](https://github.com/jefflikesbagels/hackura-docs/wiki/Post-Install-Setup#choose-your-main-phone) | Show **Make main phone** before selecting the phone. Hide the device ID. The result is already pictured. | `images/post-install/make-main-phone.png` |
+| [Bluetooth troubleshooting](https://github.com/jefflikesbagels/hackura-docs/wiki/Bluetooth-Troubleshooting#2-forget-the-car-on-your-phone) | Capture **Forget device** or **Unpair** on the Android phone. The guide already shows the car’s deletion prompt. | `images/bluetooth/forget-car-on-android.png` |
+| [Hackura settings](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#main-screen) | Show the **Wireless Android Auto** status during an active wireless session. The guide already shows **ready** and **off**. | `images/settings/wireless-android-auto-connected.png` |
+
+## On hold
+
+**02 · [Windows setup](https://github.com/jefflikesbagels/hackura-docs/wiki/Windows-Setup)**
+
+Wait until the Windows instructions are ready. The planned screenshot shows the Platform-Tools folder with `adb.exe` and a PowerShell window with `adb version` and its output.
+
+Save as `images/windows/platform-tools-and-adb-version.png`.
 
 ## Before publishing
 
-- Take vehicle photos while parked. Keep unedited originals outside the wiki checkout.
-- Remove location metadata and obscure personal details, including map locations, notifications, serial numbers, pairing codes and account names.
-- Use lowercase filenames with hyphens. Save screenshots as PNG and camera photos as JPEG. Match the filename and extension exactly in the guide.
-- For a numbered image, replace the matching comment in the guide with the image and descriptive alt text. For a shared image, reuse the same path wherever it appears.
-- Check that the image loads on the published page, then remove its row from this checklist.
+- Keep originals outside the wiki. Remove location metadata and hide maps, notifications, account names, device identifiers, fingerprints and pairing codes in public copies.
+- Use PNG for screenshots and JPEG for photos. Match the path, capitalization and extension in the guide.
+- Replace the numbered comment in the guide with the image and descriptive alt text. Reuse the same path if another page needs the image.
+- Verify the image on the published page, then remove the entry here and update the counts.
 
 ---
 
