@@ -12,19 +12,6 @@ The screenshots show **Hackura Tester Kit T400 for Linux**. Use the numbers belo
 
 If you have the T400 Linux kit, extract it to a writable folder and [open the utility](#run-the-linux-utility). On x86-64 Linux, the kit can download missing tools while you’re on Wi-Fi. Have Bash, curl, tar, unzip and the SHA checksum utilities available.
 
-<details>
-<summary>Only checking the USB connection with ADB?</summary>
-
-Use your distribution’s Android platform-tools package or download [SDK Platform-Tools for Linux](https://developer.android.com/tools/releases/platform-tools). For the ZIP download, open a terminal in the extracted folder containing `adb` and run this command.
-
-```bash
-export PATH="$PWD:$PATH"
-```
-
-Keep the terminal open and go to [Check your setup](#check-your-setup). You can follow the [head unit guide](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit) without the tester kit.
-
-</details>
-
 ## NixOS
 
 Before proceeding, paste this entire command into a terminal and run it. Keep the resulting shell open for the rest of the guide.
