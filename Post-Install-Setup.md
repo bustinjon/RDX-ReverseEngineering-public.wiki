@@ -120,6 +120,6 @@ Open the [settings guide](https://github.com/jefflikesbagels/hackura-docs/wiki/H
 | Factory Android Auto launches | Check **Disable** for this phone in the [factory device list](#disable-factory-android-auto). |
 | Phone charges but never appears | Check the data cable, projection port and **CARPLAY** USB mode. Return to Home and reconnect the phone. |
 | Hackura opens only when selected manually | Confirm the [main phone and connection mode](#choose-your-main-phone). |
-| USB works but wireless doesn’t | Check Bluetooth, the phone’s wireless mode and Hackura’s main wireless switch. |
+| USB works but wireless doesn’t | [Check Bluetooth and re-pair your phone](https://github.com/jefflikesbagels/hackura-docs/wiki/Bluetooth-Troubleshooting). |
 
 [Back to getting started](https://github.com/jefflikesbagels/hackura-docs/wiki/Home) · [Head unit controls](https://github.com/jefflikesbagels/hackura-docs/wiki/Head-Unit)

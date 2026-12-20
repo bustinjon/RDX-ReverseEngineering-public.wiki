@@ -16,6 +16,10 @@
 - [Main screen](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#main-screen) · [Buttons](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#buttons)
 - [Phone & devices](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#phones) · [Developer](https://github.com/jefflikesbagels/hackura-docs/wiki/Hackura-Settings#developer)
 
+**Troubleshooting**
+
+- [Wireless Android Auto won’t connect](https://github.com/jefflikesbagels/hackura-docs/wiki/Bluetooth-Troubleshooting)
+
 **Quick links**
 
 - [Vehicle compatibility](https://github.com/jefflikesbagels/hackura-docs/wiki/Home#vehicle-compatibility)

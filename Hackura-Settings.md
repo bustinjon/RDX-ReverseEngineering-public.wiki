@@ -14,6 +14,7 @@ This guide follows **0.9-T400**. The version appears in the upper-right corner. 
 | End a wireless session | [Main screen](#main-screen) → turn **Wireless Android Auto** off. |
 | Change what Sideview or Talk does | [Buttons](#buttons) → choose a short press or a hold. |
 | Make map guidance quieter than music | [Main screen](#main-screen) → enable **Separate navigation volume**. |
+| Fix a wireless connection that stays on **ready** | [Check Bluetooth and re-pair your phone](https://github.com/jefflikesbagels/hackura-docs/wiki/Bluetooth-Troubleshooting). |
 | Check a wireless audio issue | [Developer](#wireless-and-audio) → review **Audio stutter fix**. |
 
 ## Main screen
